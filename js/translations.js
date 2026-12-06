@@ -144,6 +144,9 @@ export const translations = {
 
     // ---- Card Pairs game ----
     pairsHow: "Mula-mula semua kad ditunjukkan. Ingat kedudukannya, kemudian kad ditutup. Ketik dua kad untuk mencari pasangan. Tiada had masa.",
+    aboutTitle: "Tentang permainan ini",
+    aboutPairs: "Permainan ini bertujuan melatih ingatan visual anda. Perhatikan kad yang dipaparkan, ingat kedudukannya, kemudian padankan setiap pasangan. Permainan ini bukan ujian dan tiada had masa. Anda boleh bermain dengan tenang dan berehat pada bila-bila masa.",
+    introNext: "Seterusnya",
     pairsStudy: "Lihat dan ingat kad-kad ini. Tekan butang apabila anda sudah bersedia.",
     pairsReady: "Saya sudah ingat, tutup kad",
     pairsNowFind: "Sekarang cari pasangan.",
@@ -172,17 +175,18 @@ export const translations = {
     symLeaf: "daun",
 
         // ---- Find the Target game (Stroop style) ----
-    colRed: "MERAH",
+    colBlack: "HITAM",
     colBlue: "BIRU",
     colGreen: "HIJAU",
     colOrange: "OREN",
     colPurple: "UNGU",
-    findHowWord: "Satu perkataan warna akan dipaparkan. Tekan butang yang sama dengan WARNA TULISAN, bukan maksud perkataan itu. Ada 12 pusingan. Tiada had masa.",
-    findHowShape: "Satu bentuk akan dipaparkan dengan perkataan di dalamnya. Tekan butang yang sama dengan WARNA SEMPADAN bentuk, abaikan perkataan di dalamnya. Ada 12 pusingan. Tiada had masa.",
+    findHowWord: "Satu perkataan warna akan dipaparkan. Tekan butang yang sama dengan WARNA TULISAN, bukan maksud perkataan itu. Ada {rounds} pusingan. Tiada had masa.",
+    findHowShape: "Satu bentuk akan dipaparkan dengan perkataan di dalamnya. Tekan butang yang sama dengan WARNA SEMPADAN bentuk, abaikan perkataan di dalamnya. Ada {rounds} pusingan. Tiada had masa.",
+    aboutFind: "Permainan ini bertujuan melatih tumpuan anda. Perhatikan warna dengan teliti dan abaikan perkataan yang mungkin mengelirukan. Permainan ini bukan ujian dan tiada had masa. Kesilapan adalah perkara biasa dan tidak mengapa.",
     findPromptWord: "Tekan warna TULISAN",
     findPromptShape: "Tekan warna SEMPADAN",
-    findExampleWord: "Contoh: perkataan MERAH ditulis dengan warna biru. Tekan BIRU.",
-    findExampleShape: "Contoh: bentuk bersempadan biru dengan perkataan MERAH di dalam. Tekan BIRU.",
+    findExampleWord: "Contoh: perkataan HITAM ditulis dengan warna biru. Tekan BIRU.",
+    findExampleShape: "Contoh: bentuk bersempadan biru dengan perkataan HITAM di dalam. Tekan BIRU.",
     findAnswers: "Butang warna",
     findLevel: "Tahap {n} daripada {total}",
     findRound: "Pusingan {n} daripada {total}",
@@ -198,6 +202,7 @@ export const translations = {
 
        // ---- Quick Tap game (bubble tracking) ----
     tapHow: "Beberapa gelembung akan dipaparkan dan {targets} daripadanya ditanda. Ingat yang mana satu. Kemudian semua gelembung nampak sama dan bergerak, jadi jejak gelembung yang ditanda dengan mata anda. Apabila berhenti, ketik gelembung tadi. Ada {rounds} pusingan. Anda boleh berehat sebelum setiap pusingan.",
+    aboutTap: "Permainan ini bertujuan melatih tumpuan dan ketangkasan mata anda. Ikuti gelembung yang ditandakan semasa ia bergerak. Permainan ini bukan ujian dan anda boleh berehat sebelum setiap pusingan.",
     tapArena: "Kawasan gelembung",
     tapLevel: "Tahap {n} daripada {total}: jejak {targets} daripada {bubbles} gelembung",
     tapRound: "Pusingan {n} daripada {total}",
@@ -242,6 +247,27 @@ export const translations = {
     howLevelsChange: "Bagaimana tahap berubah",
     levelRule: "Naik satu tahap apabila ketepatan 80% atau lebih dalam 3 sesi. Turun satu tahap apabila di bawah 50%.",
     howAiWorks: "Bagaimana AI berfungsi",
+    aiHowText: "CogniCare menggunakan peraturan mudah, bukan diagnosis. Ia melihat ketepatan, tahap dan bila anda terakhir bermain, kemudian mencadangkan satu permainan. Ia boleh tersilap dan hanya sebagai cadangan.",
+
+    // ---- Today's suggestion: reasons ----
+    recReasonFocus: "Anda memilih kategori ini semasa mula.",
+    recReasonStart: "Mari mulakan dengan permainan yang mudah.",
+    recReasonEasier: "Sesi lepas agak sukar. Cuba permainan lain dahulu.",
+    recReasonNearLevelUp: "Satu lagi sesi baik untuk naik tahap.",
+    recReasonComeback: "Sudah beberapa hari. Mari mula perlahan.",
+    recReasonBalance: "Anda belum banyak melatih permainan ini.",
+    recPlayNow: "Jom main lagi",
+
+    // ---- Progress screen ----
+    statusDeclining: "Sedikit menurun",
+    progressNoSessions: "Belum ada sesi. Mulakan permainan pertama anda.",
+    progressSessions: "{n} sesi dimainkan",
+    progressGoodSessions: "{n} daripada 3 sesi baik untuk naik tahap",
+    progressMaxLevel: "Tahap tertinggi dicapai",
+    progressReaction: "Purata masa tindak balas: {n} saat",
+    progressPlayedToday: "Dimainkan hari ini",
+    progressPlayedDaysAgo: "Dimainkan {n} hari lalu",
+    progressNever: "Belum dimainkan",
 
     // ---- Settings / Profile ----
     settingsTitle: "Tetapan Anda",
@@ -517,6 +543,9 @@ export const translations = {
 
     // ---- Card Pairs game ----
     pairsHow: "First, all the cards are shown. Remember where they are, then the cards turn over. Tap two cards to find the pairs. There is no time limit.",
+    aboutTitle: "About this game",
+    introNext: "Next",
+    aboutPairs: "This game is designed to practise your visual memory. Look at the cards shown, remember where they are, then match each pair. It is not a test and there is no time limit. You can play calmly and rest at any time.",
     pairsStudy: "Look at these cards and remember them. Press the button when you are ready.",
     pairsReady: "I remember them, turn the cards over",
     pairsNowFind: "Now find the pairs.",
@@ -545,17 +574,18 @@ export const translations = {
     symLeaf: "leaf",
 
         // ---- Find the Target game (Stroop style) ----
-    colRed: "RED",
+    colBlack: "BLACK",
     colBlue: "BLUE",
     colGreen: "GREEN",
     colOrange: "ORANGE",
     colPurple: "PURPLE",
-    findHowWord: "A colour word will be shown. Press the button that matches the COLOUR OF THE TEXT, not what the word says. There are 12 rounds. There is no time limit.",
-    findHowShape: "A shape will be shown with a word inside it. Press the button that matches the BORDER COLOUR of the shape, and ignore the word inside. There are 12 rounds. There is no time limit.",
+    findHowWord: "A colour word will be shown. Press the button that matches the COLOUR OF THE TEXT, not what the word says. There are {rounds} rounds. There is no time limit.",
+    aboutFind: "This game is designed to practise your focus. Look carefully at the colours and ignore words that may be confusing. It is not a test and there is no time limit. Mistakes are normal and perfectly fine.",
+    findHowShape: "A shape will be shown with a word inside it. Press the button that matches the BORDER COLOUR of the shape, and ignore the word inside. There are {rounds} rounds. There is no time limit.",
     findPromptWord: "Press the colour of the TEXT",
     findPromptShape: "Press the colour of the BORDER",
-    findExampleWord: "Example: the word RED written in blue. Press BLUE.",
-    findExampleShape: "Example: a shape with a blue border and the word RED inside. Press BLUE.",
+    findExampleWord: "Example: the word BLACK written in blue. Press BLUE.",
+    findExampleShape: "Example: a shape with a blue border and the word BLACK inside. Press BLUE.",
     findAnswers: "Colour buttons",
     findLevel: "Level {n} of {total}",
     findRound: "Round {n} of {total}",
@@ -571,6 +601,7 @@ export const translations = {
 
     // ---- Quick Tap game (bubble tracking) ----
     tapHow: "Some bubbles will be shown and {targets} of them are marked. Remember which ones. Then all the bubbles look the same and move, so follow the marked bubbles with your eyes. When they stop, tap the bubbles you followed. There are {rounds} rounds. You can rest before each round.",
+    aboutTap: "This game is designed to practise your focus and eye tracking. Follow the marked bubbles as they move. It is not a test and you can rest before each round.",
     tapArena: "Bubble area",
     tapLevel: "Level {n} of {total}: track {targets} of {bubbles} bubbles",
     tapRound: "Round {n} of {total}",
@@ -615,6 +646,27 @@ export const translations = {
     howLevelsChange: "How levels change",
     levelRule: "Go up one level when accuracy is 80% or more in 3 sessions. Go down one level when it is below 50%.",
     howAiWorks: "How the AI works",
+    aiHowText: "CogniCare uses simple rules, not a diagnosis. It looks at accuracy, level and when you last played, then suggests one game. It can be wrong and is only a suggestion.",
+
+    // ---- Today's suggestion: reasons ----
+    recReasonFocus: "You chose this category when you started.",
+    recReasonStart: "Let's start with an easy game.",
+    recReasonEasier: "The last session was a bit hard. Try another game first.",
+    recReasonNearLevelUp: "One more good session to go up a level.",
+    recReasonComeback: "It has been a few days. Let's start gently.",
+    recReasonBalance: "You have not practised this game much.",
+    recPlayNow: "Let's play more",
+
+    // ---- Progress screen ----
+    statusDeclining: "A little lower",
+    progressNoSessions: "No sessions yet. Start your first game.",
+    progressSessions: "{n} sessions played",
+    progressGoodSessions: "{n} of 3 good sessions to go up a level",
+    progressMaxLevel: "Highest level reached",
+    progressReaction: "Average reaction time: {n} seconds",
+    progressPlayedToday: "Played today",
+    progressPlayedDaysAgo: "Played {n} days ago",
+    progressNever: "Not played yet",
 
     // ---- Settings / Profile ----
     settingsTitle: "Your Settings",

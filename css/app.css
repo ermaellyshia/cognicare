@@ -786,3 +786,181 @@ fieldset .choice:has(input:checked) {
   box-shadow: 0 0 0 5px #fff, 0 0 0 9px var(--ink);
 }
 .bubble.is-missed::after { content: "\2605"; }
+
+/* ============================================================
+   PROGRESS SCREEN (Kemajuan) - one card for each game
+   ============================================================ */
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.game-card-title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+}
+.game-card-cat {
+  margin: 0;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+/* Trend badge. Always an arrow + words, never colour only. */
+.trend {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 14px;
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  background: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+.trend::before { font-size: 20px; }
+.trend-improving { border-color: #2b6e3f; background: #e6f4ea; color: #12361f; }
+.trend-improving::before { content: "\2191"; }
+.trend-steady { border-color: var(--primary); background: var(--tint); color: var(--primary-dark); }
+.trend-steady::before { content: "\2192"; }
+.trend-declining { border-color: #8a5a00; background: #fdf3dc; color: #4a3000; }
+.trend-declining::before { content: "\2193"; }
+.trend-starting { border-color: var(--border); background: #fff; color: var(--ink); }
+.trend-starting::before { content: "\2605"; }
+
+/* Level bar: 5 segments, the filled ones are the levels reached */
+.level-bar {
+  display: flex;
+  gap: 6px;
+}
+.level-seg {
+  flex: 1;
+  height: 14px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+.level-seg.is-done {
+  border-color: var(--primary-dark);
+  background: var(--primary);
+}
+
+/* Good sessions toward the next level: 3 dots, filled = done */
+.dots {
+  display: flex;
+  gap: 10px;
+}
+.dot {
+  width: 22px;
+  height: 22px;
+  border: 3px solid var(--primary);
+  border-radius: 50%;
+  background: #fff;
+}
+.dot.is-on { background: var(--primary); }
+
+.game-card p { margin: 0; }
+
+/* ============================================================
+   DISPLAY PREFERENCES (Settings: text size + high contrast)
+   js/auth.js sets  <html data-font="...">  and  <html data-contrast="high">.
+   The design is built in fixed px, so we scale the whole page with
+   "zoom". "large" is the normal look (the default for seniors).
+   ============================================================ */
+html { --zoom: 1; }
+html[data-font="small"]       { --zoom: 0.85; }
+html[data-font="medium"]      { --zoom: 0.92; }
+html[data-font="large"]       { --zoom: 1; }
+html[data-font="extra-large"] { --zoom: 1.2; }
+
+body {
+  zoom: var(--zoom);
+  /* keep the page full height after zooming */
+  min-height: calc(100vh / var(--zoom));
+}
+
+/* High contrast: pure black on white, darker blues, black borders */
+html[data-contrast="high"] {
+  --bg: #ffffff;
+  --ink: #000000;
+  --border: #000000;
+  --primary: #0b2e6b;
+  --primary-dark: #061c44;
+  --tint: #eef3ff;
+}
+html[data-contrast="high"] a { text-decoration: underline; }
+
+/* ============================================================
+   FEEDBACK ROUND 1 (Puan Yam): richer background + stronger contrast
+   ============================================================ */
+
+/* ---- Background: soft blue to green to warm cream, with faint dots ---- */
+html:not([data-contrast="high"]) body {
+  background:
+    radial-gradient(rgba(29, 78, 158, 0.07) 2px, transparent 2px) 0 0 / 28px 28px,
+    linear-gradient(180deg, #d6e8f5 0%, #e3f0e4 55%, #fbeed6 100%);
+  background-attachment: fixed;
+}
+
+/* Cards stay white so text sits on a clean surface */
+.panel,
+.game-card {
+  background: #ffffff;
+  border: 3px solid #3b4a5e;
+  box-shadow: 0 4px 0 rgba(59, 74, 94, 0.18);
+}
+
+/* ---- Progress screen: stronger text and bars ---- */
+.game-card,
+.game-card p,
+.game-card span,
+.game-card li,
+.game-card .note {
+  color: #14202e;
+}
+.game-card h2,
+.game-card h3 {
+  color: #0b1a2b;
+}
+
+/* Level progress bars: thicker, clear border, solid fill */
+.level-bar .dot,
+.dots .dot,
+.dots span {
+  border: 3px solid #14202e;
+}
+
+/* Bottom tab bar: solid, easy to see */
+.tabbar {
+  background: #ffffff;
+  border-top: 3px solid #3b4a5e;
+}
+.tabbar .tab { color: #14202e; }
+
+/* High contrast mode keeps a plain white background */
+html[data-contrast="high"] body { background: #ffffff; }
+
+/* ============================================================
+   COLOUR-BLIND FRIENDLY PALETTE (Find the Target)
+   Blue, orange and black are easy to tell apart for all common types
+   of colour blindness. Purple and green are only used in harder levels.
+   All colours are at least 3:1 on white (used for large bold text only).
+   ============================================================ */
+:root {
+  --c-blue:   #0072b2;
+  --c-orange: #d55e00;
+  --c-black:  #1a1a1a;
+  --c-purple: #7b3fa0;
+  --c-green:  #009e73;
+}
+.ink-black { color: var(--c-black); }
+.bg-black  { background: var(--c-black); }
+
+/* White text on dark buttons, dark text on the lighter green */
+.bg-blue,
+.bg-orange,
+.bg-black,
+.bg-purple { color: #ffffff; }
+.bg-green  { color: #14202e; }

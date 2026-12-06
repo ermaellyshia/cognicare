@@ -3,7 +3,9 @@
   CogniCare - find.html   (Attention game: Find the Target = Stroop style)
 
   Three screens in one page. js/game-find.js shows one at a time:
-    #intro   instructions + an example + Start button
+    #intro   two short steps (js/intro-steps.js):
+               step 1: "About this game" + Next button
+               step 2: instructions + an example + Start button
     #play    the word or shape + the colour buttons
     #result  the result and the level for next time
 
@@ -12,6 +14,7 @@
   round, prompt, stimulus, answers, status,
   res-rounds, res-accuracy, res-time, res-level, save-status, again-btn,
   form-message
+  IDs that js/intro-steps.js needs: intro, next-btn, start-btn
 -->
 <html lang="ms">
 <head>
@@ -42,16 +45,23 @@
 
     <div id="form-message" role="alert" aria-live="assertive" hidden></div>
 
-    <!-- ========== 1. INTRO ========== -->
+    <!-- ========== 1. INTRO (two steps) ========== -->
     <section id="intro" class="stack" aria-labelledby="game-title">
       <div class="hero">
         <h1 id="game-title" data-i18n="gameFindTarget">Find the Target</h1>
         <p id="level-text">&nbsp;</p>
       </div>
-      <!-- The text depends on the level (word or shape); js/game-find.js fills it -->
-      <p id="how-text" class="panel"></p>
-      <!-- A small example, drawn by js/game-find.js -->
-      <div id="example" class="panel stroop-example" aria-hidden="true"></div>
+
+      <!-- STEP 1: about the game -->
+      <div class="panel" data-step="1">
+        <h2 data-i18n="aboutTitle">About this game</h2>
+        <p data-i18n="aboutFind">This game is designed to practise your focus.</p>
+      </div>
+      <button type="button" id="next-btn" class="btn" data-i18n="introNext">Next</button>
+
+      <!-- STEP 2: how to play + example; js/game-find.js fills these two -->
+      <p id="how-text" class="panel" data-step="2"></p>
+      <div id="example" class="panel stroop-example" data-step="2" aria-hidden="true"></div>
       <button type="button" id="start-btn" class="btn" data-i18n="startGame">Start Game</button>
     </section>
 
@@ -100,5 +110,6 @@
   </footer>
 
   <script type="module" src="js/game-find.js"></script>
+  <script type="module" src="js/intro-steps.js"></script>
 </body>
 </html>

@@ -1,12 +1,15 @@
 /**
  * CogniCare - game-find.js  (Cari Sasaran / Find the Target = Stroop style)
- * Attention game. 12 rounds, no time limit. One tap per round.
+ * Attention game. 8 rounds, no time limit. One tap per round.
  *   Levels 1-3 ("word"):  a colour word is shown; tap the INK colour.
  *   Levels 4-5 ("shape"): a shape with a coloured border and a word inside;
  *                         tap the BORDER colour and ignore the word.
  * Level rule: up after 3 sessions >= 80% accuracy at the same level,
  * down when the last session is < 50%.
  * Reaction time (avg_response_ms) is saved for the AI recommender.
+ *
+ * Colours are chosen to be easy to tell apart for people with colour blindness:
+ * blue, orange and black first; purple and green only in the harder levels.
  */
 import { t, applyTranslations } from "./translations.js";
 import { requireAuth } from "./auth.js";
@@ -14,7 +17,7 @@ import * as api from "./firebase-config.js";
 
 // ---------- Settings ----------
 const GAME_TYPE = "Find the Target";
-const ROUNDS = 12;
+const ROUNDS = 8;
 
 // "label" must match difficulty_levels.level_label (migration 006)
 const LEVELS = [
@@ -25,13 +28,15 @@ const LEVELS = [
   { label: "Shape 5 colours hard", colours: 5, mismatch: 1,    mode: "shape" },
 ];
 
-// Fixed order, so the buttons stay in the same place every round
+// Fixed order, so the buttons stay in the same place every round.
+// Level 1-2 use the first 3, level 3-4 the first 4, level 5 all 5.
+// hex values match the palette in css/app.css.
 const COLOURS = [
-  { id: "red",    key: "colRed",    ink: "ink-red",    bg: "bg-red",    hex: "#c62828" },
-  { id: "blue",   key: "colBlue",   ink: "ink-blue",   bg: "bg-blue",   hex: "#1d4e9e" },
-  { id: "green",  key: "colGreen",  ink: "ink-green",  bg: "bg-green",  hex: "#2b7a3d" },
-  { id: "orange", key: "colOrange", ink: "ink-orange", bg: "bg-orange", hex: "#b85500" },
-  { id: "purple", key: "colPurple", ink: "ink-purple", bg: "bg-purple", hex: "#6a2c91" },
+  { id: "blue",   key: "colBlue",   ink: "ink-blue",   bg: "bg-blue",   hex: "#0072b2" },
+  { id: "orange", key: "colOrange", ink: "ink-orange", bg: "bg-orange", hex: "#d55e00" },
+  { id: "black",  key: "colBlack",  ink: "ink-black",  bg: "bg-black",  hex: "#1a1a1a" },
+  { id: "purple", key: "colPurple", ink: "ink-purple", bg: "bg-purple", hex: "#7b3fa0" },
+  { id: "green",  key: "colGreen",  ink: "ink-green",  bg: "bg-green",  hex: "#009e73" },
 ];
 const SHAPES = ["circle", "square", "triangle"];
 
@@ -56,6 +61,7 @@ let userId = null;       // logged-in user
 
 const level = () => LEVELS[levelIndex];
 const activeColours = () => COLOURS.slice(0, level().colours);
+const colourById = (id) => COLOURS.find((c) => c.id === id);
 
 // ---------- Level logic (same rules as Card Pairs) ----------
 function readLevelIndex(session) {
@@ -145,14 +151,14 @@ function stimulusHTML(mode, shape, wordColour, answerColour) {
 function renderIntro() {
   const lv = level();
   el.levelText.textContent = t("findLevel", { n: levelIndex + 1, total: LEVELS.length });
-  el.howText.textContent = t(lv.mode === "word" ? "findHowWord" : "findHowShape");
+  el.howText.textContent = t(lv.mode === "word" ? "findHowWord" : "findHowShape", { rounds: ROUNDS });
 
-  // Example: the word RED/MERAH in blue (or on a blue-bordered shape) -> press BLUE
-  const red = COLOURS[0];
-  const blue = COLOURS[1];
+  // Example: the word BLACK/HITAM in blue (or on a blue-bordered shape) -> press BLUE
+  const black = colourById("black");
+  const blue = colourById("blue");
   const exampleKey = lv.mode === "word" ? "findExampleWord" : "findExampleShape";
   el.example.innerHTML =
-    `<div class="stroop-stimulus">${stimulusHTML(lv.mode, "triangle", red, blue)}</div>` +
+    `<div class="stroop-stimulus">${stimulusHTML(lv.mode, "triangle", black, blue)}</div>` +
     `<p>${t(exampleKey)}</p>`;
 }
 
@@ -203,8 +209,7 @@ function renderPlayTexts() {
   el.prompt.textContent = t(level().mode === "word" ? "findPromptWord" : "findPromptShape");
   el.answers.setAttribute("aria-label", t("findAnswers"));
   el.answers.querySelectorAll(".answer-btn").forEach((b) => {
-    const c = COLOURS.find((x) => x.id === b.dataset.id);
-    b.textContent = t(c.key);
+    b.textContent = t(colourById(b.dataset.id).key);
   });
 }
 
