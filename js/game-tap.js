@@ -117,7 +117,7 @@ function updateIntroTexts() {
   el.levelText.textContent = t("tapLevel", {
     n: levelIndex + 1, total: LEVELS.length, targets: lv.targets, bubbles: lv.bubbles,
   });
-    el.howText.textContent = t("tapHow", { targets: lv.targets, rounds: ROUNDS });
+  el.howText.textContent = t("tapHow", { targets: lv.targets, rounds: ROUNDS });
 }
 
 // ---------- Bubbles ----------

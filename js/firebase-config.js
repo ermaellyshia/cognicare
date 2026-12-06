@@ -336,7 +336,7 @@ export async function updateUserProfile(userId, changes) {
   }
   if (Object.keys(allowed).length === 0) throw new Error("Nothing to update.");
 
-  const result = await request("/users/me", { method: "PATCH", body: allowed });
+  const result = await request("/me", { method: "PATCH", body: allowed });
   cachedProfile = result.user || { ...cachedProfile, ...allowed };
   return allowed;
 }
@@ -406,6 +406,14 @@ export async function getUserSessions(userId, gameType = "All") {
 export async function getAllSessions(gameType = "All") {
   const response = await request(`/sessions/all?${new URLSearchParams({ gameType })}`);
   return response.sessions;
+}
+
+/**
+ * Today's suggestion + a summary of each game for the logged-in user.
+ * The server returns KEYS (nameKey, reasonKey, ...); translate them with t().
+ */
+export async function getRecommendation() {
+  return request("/recommend");
 }
 
 /** Summary numbers for the dashboard cards (worked out here, no request). */

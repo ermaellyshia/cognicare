@@ -1,55 +1,146 @@
 <!DOCTYPE html>
 <!--
-  CogniCare - welcome.html  (Increment 1: first screen)
-
+  CogniCare - welcome.html (new design)
   Two big choices only: Login or Register. Language can be changed here.
-  The logic is in js/welcome.js (language buttons + "already logged in?").
-
-  The text inside each tag is only a fallback shown for a split second;
-  data-i18n replaces it with the chosen language (see translations.js).
+  Logic is in js/welcome.js (language buttons + "already logged in?").
+  The text inside each tag is only a fallback; data-i18n replaces it.
 -->
 <html lang="ms">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b5ea8">
+  <meta name="theme-color" content="#1d4e9e">
   <title>CogniCare</title>
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+
+  <style>
+    /* Page-only styles for the welcome screen */
+    .wl-header {
+      background: #fff;
+      border-bottom: 4px solid var(--primary, #1d4e9e);
+    }
+    .wl-header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .wl-brand {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary, #1d4e9e);
+    }
+    .wl-lang { display: flex; gap: 8px; }
+    .wl-lang button {
+      min-height: 48px;
+      padding: 8px 16px;
+      font: inherit;
+      font-weight: 700;
+      color: var(--primary, #1d4e9e);
+      background: #fff;
+      border: 3px solid var(--primary, #1d4e9e);
+      border-radius: 14px;
+      cursor: pointer;
+    }
+    .wl-lang button[aria-pressed="true"] {
+      color: #fff;
+      background: var(--primary, #1d4e9e);
+    }
+    .wl-lang button[aria-pressed="true"]::before { content: "\2714\00a0"; }
+    .wl-lang button:focus-visible,
+    .wl-btn:focus-visible {
+      outline: 4px solid #000;
+      outline-offset: 3px;
+    }
+
+    .wl-main {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 40px 16px 56px;
+      text-align: center;
+    }
+    .wl-main h1 {
+      margin: 0 0 12px;
+      font-size: 2.4rem;
+      line-height: 1.2;
+      color: var(--ink, #1a1a1a);
+    }
+    .wl-main p {
+      margin: 0 0 32px;
+      font-size: 1.3rem;
+      color: var(--ink, #1a1a1a);
+    }
+    .wl-card {
+      display: grid;
+      gap: 16px;
+      padding: 24px;
+      background: #fff;
+      border: 2px solid var(--border, #8a93a6);
+      border-radius: 20px;
+    }
+    .wl-btn {
+      display: block;
+      box-sizing: border-box;
+      width: 100%;
+      min-height: 64px;
+      padding: 16px;
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 14px;
+      border: 3px solid var(--primary, #1d4e9e);
+    }
+    .wl-btn-primary {
+      color: #fff;
+      background: var(--primary, #1d4e9e);
+    }
+    .wl-btn-secondary {
+      color: var(--primary, #1d4e9e);
+      background: #fff;
+    }
+
+    .wl-footer {
+      padding: 20px 16px;
+      text-align: center;
+      color: var(--ink, #1a1a1a);
+      border-top: 2px solid var(--border, #8a93a6);
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Lets keyboard / screen-reader users jump past the header -->
   <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <span class="brand">CogniCare</span>
+  <header class="wl-header">
+    <div class="wl-header-inner">
+      <span class="wl-brand">CogniCare</span>
 
-      <div class="btn-group" role="group" aria-labelledby="lang-label">
+      <div class="wl-lang" role="group" aria-labelledby="lang-label">
         <span id="lang-label" class="sr-only" data-i18n="language">Language</span>
-        <button type="button" class="btn filter-btn" data-set-lang="bm" aria-pressed="false">Bahasa Malaysia</button>
-        <button type="button" class="btn filter-btn" data-set-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-set-lang="bm" aria-pressed="false">Bahasa Malaysia</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
       </div>
     </div>
   </header>
 
-  <main id="main" class="container container-narrow">
+  <main id="main" class="wl-main">
+    <h1 data-i18n="welcome">Selamat datang</h1>
+    <p data-i18n="tagline">Latihan otak untuk hati yang ceria</p>
 
-    <div class="hero">
-      <h1 data-i18n="welcome">Selamat datang</h1>
-      <p data-i18n="tagline">Latihan otak untuk hati yang ceria</p>
-    </div>
-
-    <section class="card" aria-label="CogniCare">
-      <a class="btn btn-large btn-block" href="login.html" data-i18n="login">Log Masuk</a>
-      <a class="btn btn-secondary btn-large btn-block mt-2" href="register.html" data-i18n="register">Daftar</a>
+    <section class="wl-card" aria-label="CogniCare">
+      <a class="wl-btn wl-btn-primary" href="login.html" data-i18n="login">Log Masuk</a>
+      <a class="wl-btn wl-btn-secondary" href="register.html" data-i18n="register">Daftar</a>
     </section>
-
   </main>
 
-  <footer class="site-footer">
-    <p>CogniCare</p>
+  <footer class="wl-footer">
+    <p style="margin:0;font-size:1rem;">CogniCare</p>
   </footer>
 
   <script type="module" src="js/welcome.js"></script>

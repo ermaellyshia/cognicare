@@ -3,7 +3,9 @@
   CogniCare - tap.html   (Quick Tap = bubble tracking)
 
   Three screens in one page. js/game-tap.js shows one at a time:
-    #intro   instructions + Start button
+    #intro   two short steps (js/intro-steps.js):
+               step 1: "About this game" + Next button
+               step 2: instructions + Start button
     #play    the bubbles. Each round has 3 phases:
                look  -> targets are marked, player presses "I remember"
                track -> all bubbles look the same and move
@@ -15,6 +17,7 @@
   round, prompt, arena, action-btn, status,
   res-rounds, res-accuracy, res-time, res-level, save-status, again-btn,
   form-message
+  IDs that js/intro-steps.js needs: intro, next-btn, start-btn
 -->
 <html lang="ms">
 <head>
@@ -45,14 +48,22 @@
 
     <div id="form-message" role="alert" aria-live="assertive" hidden></div>
 
-    <!-- ========== 1. INTRO ========== -->
+    <!-- ========== 1. INTRO (two steps) ========== -->
     <section id="intro" class="stack" aria-labelledby="game-title">
       <div class="hero">
         <h1 id="game-title" data-i18n="gameQuickTap">Quick Tap</h1>
         <p id="level-text">&nbsp;</p>
       </div>
-      <!-- Instructions (js/game-tap.js fills it so it can include the level numbers) -->
-      <p id="how-text" class="panel"></p>
+
+      <!-- STEP 1: about the game -->
+      <div class="panel" data-step="1">
+        <h2 data-i18n="aboutTitle">About this game</h2>
+        <p data-i18n="aboutTap">This game is designed to practise your focus and eye tracking.</p>
+      </div>
+      <button type="button" id="next-btn" class="btn" data-i18n="introNext">Next</button>
+
+      <!-- STEP 2: how to play (js/game-tap.js fills it so it can include the level numbers) -->
+      <p id="how-text" class="panel" data-step="2"></p>
       <button type="button" id="start-btn" class="btn" data-i18n="startGame">Start Game</button>
     </section>
 
@@ -101,5 +112,6 @@
   </footer>
 
   <script type="module" src="js/game-tap.js"></script>
+  <script type="module" src="js/intro-steps.js"></script>
 </body>
 </html>

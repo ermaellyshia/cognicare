@@ -34,6 +34,7 @@ import cors from "cors";
 import authRoutes from "./routes/auth.js";
 import sessionRoutes from "./routes/sessions.js";
 import meRoutes from "./routes/me.js";
+import recommendRoutes from "./routes/recommend.js";
 
 // ------------------------------------------------------------
 // 1. SETTINGS
@@ -91,6 +92,7 @@ app.get("/api/health", async (req, res) => {
 app.use("/api/auth", authRoutes);
 app.use("/api/sessions", sessionRoutes);
 app.use("/api/me", meRoutes);
+app.use("/api/recommend", recommendRoutes);
 
 // ------------------------------------------------------------
 // 4. ERRORS  (must stay AFTER the routes)

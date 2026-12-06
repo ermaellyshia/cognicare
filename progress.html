@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!--
+  CogniCare - progress.html   (Increment 1: Progress / "Kemajuan")
+
+  Today's suggestion (rule-based AI, always only a suggestion), one card for each
+  game (level, progress to the next level, trend) and two short explanations.
+  Everything dynamic is filled in by js/progress.js from GET /api/recommend.
+  Only elderly users can open this page.
+
+  IDs that js/progress.js needs:
+  form-message, rec-game, rec-reason, rec-play, games-list
+-->
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b5c6b">
+  <title>CogniCare</title>
+  <link rel="manifest" href="manifest.json">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="brand">CogniCare</span>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="hero">
+      <h1 data-i18n="progressTitle">Your progress</h1>
+    </div>
+
+    <div id="form-message" role="alert" aria-live="assertive" hidden></div>
+
+    <!-- Today's suggestion: game, the reason ("why") and a button to play it -->
+    <section class="alert alert-info" aria-labelledby="rec-title">
+      <strong id="rec-title" data-i18n="suggestionTitle">Suggestion for you</strong><br>
+      <span id="rec-game"></span><br>
+      <span><span data-i18n="why">Why</span>: <span id="rec-reason"></span></span>
+    </section>
+    <a id="rec-play" class="btn" href="index.html" data-i18n="recPlayNow">Play now</a>
+
+    <!-- One card for each game (created by js/progress.js) -->
+    <section class="stack" aria-labelledby="games-title">
+      <h2 id="games-title" data-i18n="byCategory">By category</h2>
+      <div id="games-list" class="stack"></div>
+    </section>
+
+    <!-- Short explanations (open and close by themselves) -->
+    <details class="panel">
+      <summary data-i18n="howLevelsChange">How levels change</summary>
+      <p data-i18n="levelRule">Go up one level when accuracy is 80% or more in 3 sessions. Go down one level when it is below 50%.</p>
+    </details>
+    <details class="panel">
+      <summary data-i18n="howAiWorks">How the AI works</summary>
+      <p data-i18n="aiHowText">CogniCare uses simple rules, not a diagnosis.</p>
+    </details>
+
+    <p class="note text-center" data-i18n="disclaimerShort">Suggestions only. Not medical advice and not a diagnosis.</p>
+
+  </main>
+
+  <!-- Bottom tab bar: the same four tabs on every main screen -->
+  <nav class="tabbar" data-i18n-aria-label="mainMenu" aria-label="Main menu">
+    <ul>
+      <li>
+        <a class="tab" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg>
+          <span data-i18n="home">Home</span>
+        </a>
+      </li>
+      <li>
+        <a class="tab" href="#">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg>
+          <span data-i18n="practice">Practice</span>
+        </a>
+      </li>
+      <li>
+        <a class="tab" href="progress.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
+          <span data-i18n="progress">Progress</span>
+        </a>
+      </li>
+      <li>
+        <a class="tab" href="settings.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          <span data-i18n="settings">Settings</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <script type="module" src="js/progress.js"></script>
+</body>
+</html>
