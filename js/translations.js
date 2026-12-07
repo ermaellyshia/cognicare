@@ -145,7 +145,7 @@ export const translations = {
     // ---- Card Pairs game ----
     pairsHow: "Mula-mula semua kad ditunjukkan. Ingat kedudukannya, kemudian kad ditutup. Ketik dua kad untuk mencari pasangan. Tiada had masa.",
     aboutTitle: "Tentang permainan ini",
-    aboutPairs: "Permainan ini bertujuan melatih ingatan visual anda. Perhatikan kad yang dipaparkan, ingat kedudukannya, kemudian padankan setiap pasangan. Permainan ini bukan ujian dan tiada had masa. Anda boleh bermain dengan tenang dan berehat pada bila-bila masa.",
+    aboutPairs: "Permainan ini bertujuan melatih ingatan visual anda. Perhatikan kad yang dipaparkan, ingat kedudukannya, kemudian padankan setiap pasangan. Permainan ini bukan ujian dan tiada had masa.",
     introNext: "Seterusnya",
     pairsStudy: "Lihat dan ingat kad-kad ini. Tekan butang apabila anda sudah bersedia.",
     pairsReady: "Saya sudah ingat, tutup kad",
@@ -424,6 +424,9 @@ export const translations = {
     voiceStreak: "Anda telah bermain {days} hari berturut-turut! Syabas!",
     voiceGameOver: "Permainan tamat. Markah anda ialah {score}. Syabas!",
     voiceNotSupported: "Pelayar anda tidak menyokong suara.",
+    voiceListen: "Dengar",
+    voiceStop: "Henti",
+    voicePress: "Sila tekan butang {button}.",
   },
 
   // ==========================================================
@@ -580,7 +583,7 @@ export const translations = {
     colOrange: "ORANGE",
     colPurple: "PURPLE",
     findHowWord: "A colour word will be shown. Press the button that matches the COLOUR OF THE TEXT, not what the word says. There are {rounds} rounds. There is no time limit.",
-    aboutFind: "This game is designed to practise your focus. Look carefully at the colours and ignore words that may be confusing. It is not a test and there is no time limit. Mistakes are normal and perfectly fine.",
+    aboutFind: "This game is designed to practise your focus. Look carefully at the colours and ignore words that may be confusing. It is not a test and there is no time limit.",
     findHowShape: "A shape will be shown with a word inside it. Press the button that matches the BORDER COLOUR of the shape, and ignore the word inside. There are {rounds} rounds. There is no time limit.",
     findPromptWord: "Press the colour of the TEXT",
     findPromptShape: "Press the colour of the BORDER",
@@ -823,6 +826,9 @@ export const translations = {
     voiceStreak: "You've played {days} days in a row! Well done!",
     voiceGameOver: "Game over. Your score is {score}. Well done!",
     voiceNotSupported: "Your browser does not support voice.",
+    voiceListen: "Listen",
+    voiceStop: "Stop",
+    voicePress: "Please press the {button} button.",
   },
 };
 
