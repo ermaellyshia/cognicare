@@ -1,0 +1,2624 @@
+{
+ "bm": {
+  "CogniCare": "3e0daeb56358.mp3",
+  "Latihan otak untuk hati yang ceria": "d597192f0b18.mp3",
+  "Utama": "ac16e56f9bfa.mp3",
+  "Latihan": "95c1ad434b48.mp3",
+  "Kemajuan": "bfcd71948f32.mp3",
+  "Menu utama": "b0f59c205e90.mp3",
+  "Permainan": "eac0dd8262b8.mp3",
+  "Papan Pemuka": "6c0a4c330b59.mp3",
+  "Tetapan": "0292697a5611.mp3",
+  "Log Masuk": "270062caef8c.mp3",
+  "Daftar": "28db09b84e92.mp3",
+  "Log Keluar": "b8c97ee2295c.mp3",
+  "Pentadbir": "2ad065597f6e.mp3",
+  "Terus ke kandungan utama": "87f0c47d7007.mp3",
+  "Selamat datang": "45f94c0623da.mp3",
+  "Jom latih otak anda dengan permainan yang mudah dan menyeronokkan.": "793b774fb452.mp3",
+  "Latih minda anda, sedikit setiap hari.": "0e056d472c19.mp3",
+  "Permainan ringkas untuk Perhatian, Kelajuan Otak dan Ingatan.": "0842f8550c09.mp3",
+  "Tiada had masa.": "9f0492777bfc.mp3",
+  "Anda boleh berhenti bila-bila masa.": "78044bbed7b6.mp3",
+  "Bagus!": "66c3ed691ed7.mp3",
+  "Cuba lagi": "e510b4bb7b7f.mp3",
+  "Belum ada markah.": "64d1671b9e3a.mp3",
+  "Mainkan permainan untuk bermula!": "5fa0d09551ae.mp3",
+  "Sila tunggu...": "9e85818e928a.mp3",
+  "Berjaya disimpan.": "fbdd56c359e3.mp3",
+  "Sila log masuk dahulu.": "db81c53f20e8.mp3",
+  "Anda tidak dibenarkan melihat halaman ini.": "df0fab51cd77.mp3",
+  "TIDAK": "5f6f6b01ebe4.mp3",
+  "Main Lagi": "36b52eb64050.mp3",
+  "Simpan": "10a336ad78c9.mp3",
+  "Batal": "29d115915b59.mp3",
+  "Kembali": "fb4bdb25fb8b.mp3",
+  "Sahkan": "0cf05349ad68.mp3",
+  "Padam": "a2a164de101e.mp3",
+  "Tutup": "c7acf8a79d6a.mp3",
+  "Cari": "51fe3c215bd5.mp3",
+  "Teruskan": "fdd8b631c6b4.mp3",
+  "Log Masuk ke Akaun Anda": "aface94becf3.mp3",
+  "Cipta Akaun Baharu": "0833d44b83ba.mp3",
+  "E-mel": "d2cf14e24d79.mp3",
+  "Kata laluan": "c871abc98457.mp3",
+  "Sahkan kata laluan": "ad7368fdfb68.mp3",
+  "Nama penuh": "f9b7fb48d400.mp3",
+  "Umur": "3ab6615a205b.mp3",
+  "Terlupa kata laluan?": "7b2468aecbdf.mp3",
+  "Tetapkan Semula Kata Laluan": "78d7752155b3.mp3",
+  "Masukkan e-mel anda.": "2d70736faa28.mp3",
+  "Kami akan hantar pautan untuk menetapkan kata laluan baharu.": "87586e4a6847.mp3",
+  "Hantar Pautan": "b6226197c60f.mp3",
+  "Pautan telah dihantar ke e-mel anda.": "e3f655a0a997.mp3",
+  "Sila semak peti masuk.": "7cc04d681bf9.mp3",
+  "Belum ada akaun?": "8599bdc0db8a.mp3",
+  "Sudah ada akaun?": "134f839e5506.mp3",
+  "Tunjukkan kata laluan": "af56c7abf133.mp3",
+  "Akaun berjaya dicipta!": "2adb45caec0a.mp3",
+  "Kata laluan tidak sama.": "3f0f2b58bd37.mp3",
+  "Sila masukkan umur yang betul.": "5d7cb9fd6d55.mp3",
+  "Ruangan ini wajib diisi.": "e1cbb6e525bc.mp3",
+  "Alamat e-mel tidak betul.": "fe8f6f16fbb7.mp3",
+  "E-mel atau kata laluan salah.": "809a4aa83837.mp3",
+  "E-mel ini sudah didaftarkan.": "6ba7972b3307.mp3",
+  "Sekurang-kurangnya 6 aksara.": "4414a5d811f7.mp3",
+  "Kata laluan mestilah sekurang-kurangnya 6 aksara.": "535e8145d894.mp3",
+  "Terlalu banyak percubaan.": "9de90f598c94.mp3",
+  "Sila tunggu sebentar.": "97445fa84e48.mp3",
+  "Tiada sambungan internet.": "46041499eda0.mp3",
+  "Maaf, ada masalah.": "4d48771d71a2.mp3",
+  "Sila cuba lagi.": "92b7ad0564d3.mp3",
+  "Langkah wajib untuk pengguna baharu": "a876525dd3a2.mp3",
+  "Sebelum anda bermula": "3cc07fa858ef.mp3",
+  "Sila baca perkara penting ini.": "e3cad32208cd.mp3",
+  "Cadangan dalam CogniCare hanyalah cadangan, bukan nasihat perubatan.": "c9000bf3279b.mp3",
+  "Ia bukan diagnosis dan tidak menggantikan doktor.": "98c207d13452.mp3",
+  "Aktiviti ini membantu mengaktifkan minda warga emas.": "b82bf95395e0.mp3",
+  "Cadangan mungkin tidak sama dengan pendapat pakar.": "77b8b3e5231d.mp3",
+  "Saya faham dan setuju": "90430650cf77.mp3",
+  "Butang aktif selepas anda menanda kotak di atas.": "0f37df5a3f1b.mp3",
+  "Cadangan sahaja.": "3a692629bcce.mp3",
+  "Bukan nasihat perubatan dan bukan diagnosis.": "69ec67628161.mp3",
+  "Baca penafian semula": "dec3f1eaeb0e.mp3",
+  "Ingatan": "e93bbab9a9d9.mp3",
+  "Perhatian": "ff08105f1c2c.mp3",
+  "Kelajuan Otak": "58e8924b981d.mp3",
+  "Mengingat dan mencari pasangan": "f7b3e912ff23.mp3",
+  "Memberi tumpuan dan mencari sasaran": "7daf36e77112.mp3",
+  "Bertindak balas dengan cepat": "b2a660f845f8.mp3",
+  "Padankan Kad": "e54138c170c9.mp3",
+  "Cari Sasaran": "317d3af1b8dd.mp3",
+  "Tekan Pantas": "1ccb12f6e26a.mp3",
+  "Di mana kita mula?": "be9d70b91de2.mp3",
+  "Pilih satu.": "2179fcbac613.mp3",
+  "Anda boleh tukar bila-bila masa.": "e66ee7e89cf1.mp3",
+  "Tidak pasti?": "263d97c9cf61.mp3",
+  "Cadangkan untuk saya": "100e4150ed03.mp3",
+  "Mula-mula semua kad ditunjukkan.": "0bf4228ed514.mp3",
+  "Ingat kedudukannya, kemudian kad ditutup.": "bdd5356caafb.mp3",
+  "Ketik dua kad untuk mencari pasangan.": "8500a6303c10.mp3",
+  "Tentang permainan ini": "51fd2bdc67cc.mp3",
+  "Permainan ini bertujuan melatih ingatan visual anda.": "cb1b56efdcd0.mp3",
+  "Perhatikan kad yang dipaparkan, ingat kedudukannya, kemudian padankan setiap pasangan.": "9c7b2a3f8179.mp3",
+  "Permainan ini bukan ujian dan tiada had masa.": "61eeabf1a29a.mp3",
+  "Seterusnya": "4509cf329b8d.mp3",
+  "Lihat dan ingat kad-kad ini.": "dc93620bcc9f.mp3",
+  "Tekan butang apabila anda sudah bersedia.": "998b7a1698c1.mp3",
+  "Saya sudah ingat, tutup kad": "93ce4d836800.mp3",
+  "Sekarang cari pasangan.": "3db9b381ffbc.mp3",
+  "Papan kad": "152a98bf69ad.mp3",
+  "Padan!": "04236296d210.mp3",
+  "Tidak sama.": "4c5adea4725b.mp3",
+  "Cuba lagi.": "09009cfcabfc.mp3",
+  "Hebat!": "f010b54efd4d.mp3",
+  "Semua pasangan ditemui.": "33ab3df2e711.mp3",
+  "Tidak mengapa.": "b16e9f794f28.mp3",
+  "bulatan": "3fa675cf66c6.mp3",
+  "segi empat": "6a6b371428d3.mp3",
+  "segi tiga": "4e2fc495dee6.mp3",
+  "bintang": "40d32f075734.mp3",
+  "hati": "5488110872aa.mp3",
+  "bulan": "41cb92dc46b1.mp3",
+  "matahari": "7c9b1b327f64.mp3",
+  "daun": "0ed8e3bca87e.mp3",
+  "HITAM": "2aae673e78e0.mp3",
+  "BIRU": "2d2522c1cc14.mp3",
+  "HIJAU": "186e190fbf33.mp3",
+  "OREN": "efdf6ed041d6.mp3",
+  "UNGU": "67a7625b0754.mp3",
+  "Satu perkataan warna akan dipaparkan.": "9f845beb735f.mp3",
+  "Tekan butang yang sama dengan WARNA TULISAN, bukan maksud perkataan itu.": "fe9a0c09b926.mp3",
+  "Satu bentuk akan dipaparkan dengan perkataan di dalamnya.": "4d40879f488c.mp3",
+  "Tekan butang yang sama dengan WARNA SEMPADAN bentuk, abaikan perkataan di dalamnya.": "bfc7d10c416a.mp3",
+  "Permainan ini bertujuan melatih tumpuan anda.": "6efd9ed461ea.mp3",
+  "Perhatikan warna dengan teliti dan abaikan perkataan yang mungkin mengelirukan.": "51abec826252.mp3",
+  "Kesilapan adalah perkara biasa dan tidak mengapa.": "1c630b8de34a.mp3",
+  "Tekan warna TULISAN": "3da7958794cb.mp3",
+  "Tekan warna SEMPADAN": "3a1d3415be2b.mp3",
+  "Contoh: perkataan HITAM ditulis dengan warna biru.": "7548296e9828.mp3",
+  "Tekan BIRU.": "b5fa316f6500.mp3",
+  "Contoh: bentuk bersempadan biru dengan perkataan HITAM di dalam.": "7fb590d9ad15.mp3",
+  "Butang warna": "3482635758eb.mp3",
+  "Betul!": "dec88ccaa16d.mp3",
+  "Bagus.": "9f4a94a9c360.mp3",
+  "Bukan yang itu.": "9948ec578c6b.mp3",
+  "Kita teruskan.": "b7e322ac3bba.mp3",
+  "Semua pusingan selesai.": "af53a9b70191.mp3",
+  "Ingat yang mana satu.": "81f54235a100.mp3",
+  "Kemudian semua gelembung nampak sama dan bergerak, jadi jejak gelembung yang ditanda dengan mata anda.": "2debb9e85f53.mp3",
+  "Apabila berhenti, ketik gelembung tadi.": "5cfd7df7b88d.mp3",
+  "Anda boleh berehat sebelum setiap pusingan.": "d56288e8c848.mp3",
+  "Permainan ini bertujuan melatih tumpuan dan ketangkasan mata anda.": "7ab3427ac667.mp3",
+  "Ikuti gelembung yang ditandakan semasa ia bergerak.": "0dd8bd943a48.mp3",
+  "Permainan ini bukan ujian dan anda boleh berehat sebelum setiap pusingan.": "c1d2d13b1a09.mp3",
+  "Kawasan gelembung": "bad36968b084.mp3",
+  "Ingat gelembung yang bertanda.": "bd53eae4f877.mp3",
+  "Jejak gelembung tadi dengan mata anda.": "62df0b3da832.mp3",
+  "Saya sudah ingat, mula bergerak": "fac112da0a39.mp3",
+  "Semak jawapan saya": "9ae263c3c95c.mp3",
+  "Semua betul.": "82670741351a.mp3",
+  "Latihan hari ini: 5 minit sahaja.": "8feab59538a0.mp3",
+  "Cadangan untuk anda": "aaf0592c3f5e.mp3",
+  "Ia sekadar cadangan.": "d2422f708bb2.mp3",
+  "Kemajuan anda": "c6d47f7c6084.mp3",
+  "Semakin baik": "5dc1238f620f.mp3",
+  "Stabil": "e2c72ceaddef.mp3",
+  "Baru bermula": "8923012357fb.mp3",
+  "Mengikut kategori": "717764c00cd1.mp3",
+  "Kenapa": "b1e5c4beab98.mp3",
+  "Bagaimana tahap berubah": "d78d40791aac.mp3",
+  "Naik satu tahap apabila ketepatan 80% atau lebih dalam 3 sesi.": "163bb77d63fd.mp3",
+  "Turun satu tahap apabila di bawah 50%.": "235aed176c68.mp3",
+  "Bagaimana AI berfungsi": "1e95fe3edee5.mp3",
+  "CogniCare menggunakan peraturan mudah, bukan diagnosis.": "9215e5189b21.mp3",
+  "Ia melihat ketepatan, tahap dan bila anda terakhir bermain, kemudian mencadangkan satu permainan.": "e240051c1eaf.mp3",
+  "Ia boleh tersilap dan hanya sebagai cadangan.": "a22be79ae66f.mp3",
+  "Anda memilih kategori ini semasa mula.": "b3d89271237c.mp3",
+  "Mari mulakan dengan permainan yang mudah.": "f4999a2fb6bc.mp3",
+  "Sesi lepas agak sukar.": "d3a713e03ab1.mp3",
+  "Cuba permainan lain dahulu.": "08dc2ab538f5.mp3",
+  "Satu lagi sesi baik untuk naik tahap.": "f02e8df5109e.mp3",
+  "Sudah beberapa hari.": "47a2343f9940.mp3",
+  "Mari mula perlahan.": "a5f0cd294339.mp3",
+  "Anda belum banyak melatih permainan ini.": "05e465289f19.mp3",
+  "Jom main lagi": "ec26ab8cf481.mp3",
+  "Sedikit menurun": "8b624645b3b1.mp3",
+  "Belum ada sesi.": "82923c2758c8.mp3",
+  "Mulakan permainan pertama anda.": "d42552b1b75d.mp3",
+  "Tahap tertinggi dicapai": "c5d373bdfe6e.mp3",
+  "Dimainkan hari ini": "e22c161164ce.mp3",
+  "Belum dimainkan": "a867c27556ba.mp3",
+  "Tetapan Anda": "7904cc2ed31f.mp3",
+  "Profil": "4676e8236ccc.mp3",
+  "Profil berjaya dikemas kini.": "dda3528ea299.mp3",
+  "Bahasa": "7fe0fa244589.mp3",
+  "Bahasa Malaysia": "9cd043f568bc.mp3",
+  "English": "1f3454e36508.mp3",
+  "Kecil": "884c6475653b.mp3",
+  "Sederhana": "0fe6c979670a.mp3",
+  "Besar": "15b0cf5552d8.mp3",
+  "Sangat Besar": "d4e0ace9cfef.mp3",
+  "Mod Kontras Tinggi": "4bda3eb72dc1.mp3",
+  "Hidup": "3c1354e9b5f1.mp3",
+  "Mati": "41968f80c079.mp3",
+  "Contoh tulisan: Ini ialah saiz tulisan anda.": "a5c891d9df7f.mp3",
+  "Ahli sejak": "01c97729f080.mp3",
+  "Pembantu suara": "a4e25dfce347.mp3",
+  "Akaun": "c532b7e260d8.mp3",
+  "Pautkan Warga Emas": "8b1f1bc1eb64.mp3",
+  "Masukkan e-mel warga emas yang ingin anda pantau.": "e6bb6076b11c.mp3",
+  "E-mel warga emas": "ea650c3a2272.mp3",
+  "Pautkan": "6d8aeb6309f2.mp3",
+  "Tiada warga emas dengan e-mel ini.": "18bfd612b8d9.mp3",
+  "Warga Emas yang Dipautkan": "3263d0e140b2.mp3",
+  "Belum ada warga emas dipautkan.": "d2b37c6d2515.mp3",
+  "Buang Pautan": "575088dd37f2.mp3",
+  "Pilih warga emas": "05112354a4a8.mp3",
+  "Pautkan penjaga": "90bd9bc5ce19.mp3",
+  "Kongsi kemajuan anda dengan ahli keluarga.": "460cc49dcb1c.mp3",
+  "Anda boleh putuskan pautan bila-bila masa.": "d9c72761e3c1.mp3",
+  "E-mel penjaga": "212e0908fedd.mp3",
+  "Penjaga mesti sudah mendaftar.": "ad71ed265de3.mp3",
+  "Hantar pautan": "58533fb9e3a3.mp3",
+  "Penjaga anda": "fba500e70ed2.mp3",
+  "Pilih Permainan": "bd0561c1c235.mp3",
+  "Mula Permainan": "90b4560eeef6.mp3",
+  "Tamat Permainan": "82ace4776b95.mp3",
+  "Markah": "26cb5bfd657a.mp3",
+  "Tahap": "494b177ba645.mp3",
+  "Betul": "1d8152dd46dd.mp3",
+  "Salah": "71f7a9814b64.mp3",
+  "Pusingan": "98e27d245c67.mp3",
+  "Permainan Tamat": "be1892bb91fd.mp3",
+  "Cara Bermain": "c259ddf894a9.mp3",
+  "Arahan": "a8f017a9d21f.mp3",
+  "Petunjuk": "7e3946237f2e.mp3",
+  "Masa": "21e08b261f3e.mp3",
+  "saat": "fb251fda97d8.mp3",
+  "Markah anda telah disimpan.": "8173a28b5d4d.mp3",
+  "Markah tidak dapat disimpan.": "ba6bf00d1344.mp3",
+  "Sila semak sambungan internet.": "93cb65d6d5cf.mp3",
+  "Suara Hidup": "1fee564ebd5f.mp3",
+  "Suara Mati": "33aebc5bebb1.mp3",
+  "Baca dengan Kuat": "e7c524bec7e4.mp3",
+  "Sedang mendengar...": "ad3c95b01683.mp3",
+  "Sebut \"Mula\" untuk bermula.": "ae5ebf503895.mp3",
+  "Jeda": "6d75fd194d57.mp3",
+  "Sambung": "5d1eac0aefc5.mp3",
+  "Permainan dijeda": "958f5d3ac93f.mp3",
+  "Ambil masa anda.": "a87c6988f8ab.mp3",
+  "Tekan Sambung apabila sudah bersedia.": "684d3bbe46df.mp3",
+  "Pusingan ini akan bermula semula dengan nombor baharu.": "2db97b8a5781.mp3",
+  "Selesai": "f0c8cfa16799.mp3",
+  "Pusingan Latihan": "bbaba63ff28f.mp3",
+  "Latihan ini tidak dikira dalam markah anda dan tiada tekanan masa.": "841092b89226.mp3",
+  "Kali pertama?": "031750ecb436.mp3",
+  "Cuba latihan ringkas dahulu supaya lebih mudah faham.": "ce6544ae2c5e.mp3",
+  "Lihat nombor ini dan ingat.": "82d79045b1b9.mp3",
+  "Kemudian tekan Seterusnya.": "dcc46f0a6db2.mp3",
+  "Jawapan: YA.": "4aca4871c3f7.mp3",
+  "Jawapan: TIDAK.": "f46918bb005e.mp3",
+  "Anda sudah faham cara bermain.": "0ed29afcaa9c.mp3",
+  "Tekan Mula Permainan bila bersedia.": "8a70ef8c87ff.mp3",
+  "Langkau": "5eb99fe0711e.mp3",
+  "Ketepatan": "8bdcb6056533.mp3",
+  "Tahap tertinggi": "78de0e66de6a.mp3",
+  "Purata masa menjawab": "571b818d3c94.mp3",
+  "Tamatkan permainan sekarang?": "cc18b23a773c.mp3",
+  "Markah anda setakat ini akan disimpan.": "65d08652c8d8.mp3",
+  "Kemajuan Anda": "1957db2a2acc.mp3",
+  "Jumlah Permainan": "6a0b881201ef.mp3",
+  "Purata Markah": "2a9f2e1d5ce6.mp3",
+  "Markah Terbaik": "29240bfccf19.mp3",
+  "Tapis mengikut jenis permainan": "38dd7ea937ba.mp3",
+  "Semua Permainan": "0418fba0b1af.mp3",
+  "Sejarah Markah": "a96ef43d6e75.mp3",
+  "Markah dari Semasa ke Semasa": "9d6b33974c0d.mp3",
+  "Tarikh": "fbbca939831e.mp3",
+  "Jenis Permainan": "681bab9beb5c.mp3",
+  "Kesukaran": "f254fee1464b.mp3",
+  "Tempoh": "f99876167588.mp3",
+  "Kemajuan Semua Pengguna": "1890dd25f331.mp3",
+  "Pengguna": "e8c248aedf49.mp3",
+  "Tiada data untuk dipaparkan.": "03944f3e0897.mp3",
+  "Panel Pentadbir": "8995b8b1e545.mp3",
+  "Semua Pengguna": "bd0323fe3b12.mp3",
+  "Padam Pengguna": "f005e2d7c557.mp3",
+  "Tindakan ini tidak boleh dibatalkan.": "9385ae59d455.mp3",
+  "Pengguna telah dipadam.": "e65762528d32.mp3",
+  "Log Sistem": "3c00662fd0fd.mp3",
+  "Prestasi Sistem": "0727582e242d.mp3",
+  "Konfigurasi Sistem": "d8e215902fd9.mp3",
+  "Tindakan": "a191c80ffaef.mp3",
+  "Butiran": "cee3220deb86.mp3",
+  "Jumlah Pengguna": "f4fc2fe5e104.mp3",
+  "Jumlah Sesi Permainan": "2cc2f07ae835.mp3",
+  "Pemain Aktif (7 hari)": "cb7c23aa2fba.mp3",
+  "Masa Respons Pangkalan Data": "3a95d22bc91b.mp3",
+  "Status": "2c2009f1531a.mp3",
+  "Nama": "c996eb767014.mp3",
+  "Selamat datang ke CogniCare.": "83d3a9fcfa87.mp3",
+  "Mari kita mulakan latihan otak.": "824d17b45c52.mp3",
+  "Teruskan!": "38d721b10ed5.mp3",
+  "Mari cuba lagi.": "1e0097473092.mp3",
+  "Syabas!": "1e7d085d191a.mp3",
+  "Permainan tamat.": "d1632217f31a.mp3",
+  "Pelayar anda tidak menyokong suara.": "8c8601363ac0.mp3",
+  "Dengar": "3bfca3bc632d.mp3",
+  "Henti": "8064f527ad95.mp3"
+ },
+ "en": {
+  "CogniCare": "09ac0e38ed4a.mp3",
+  "Brain training for a happy heart": "0d22843ec329.mp3",
+  "Home": "29e43eefef7e.mp3",
+  "Practice": "3da6cc646952.mp3",
+  "Progress": "2418eb96ef27.mp3",
+  "Main menu": "314a86868ed9.mp3",
+  "Games": "8230db196bac.mp3",
+  "Dashboard": "ae904c34c7b5.mp3",
+  "Settings": "150fc2c46e33.mp3",
+  "Login": "9de52c5dc717.mp3",
+  "Register": "84746abb6e3f.mp3",
+  "Logout": "42357b9d9777.mp3",
+  "Admin": "c6dcd85f9b4f.mp3",
+  "Skip to main content": "02234ece866f.mp3",
+  "Welcome": "f0bf840d6bf2.mp3",
+  "Let's train your brain with simple and enjoyable games.": "3069acdfa269.mp3",
+  "Train your mind, a little every day.": "f6b2b87d404a.mp3",
+  "Simple games for Attention, Brain Speed and Memory.": "c76744a06bc7.mp3",
+  "No time limits.": "c081d2c925f4.mp3",
+  "You can stop at any time.": "ad39e29cf5d5.mp3",
+  "Good Job!": "2168749de969.mp3",
+  "Try Again": "91ee6f4ebc64.mp3",
+  "No scores yet.": "09fb344e5bd5.mp3",
+  "Play a game to get started!": "07a9ca6fe678.mp3",
+  "Please wait...": "8cf72f6cb846.mp3",
+  "Saved successfully.": "ac907897d2cb.mp3",
+  "Please log in first.": "88fcb1ffac20.mp3",
+  "You are not allowed to view this page.": "33fabba68da7.mp3",
+  "YES": "630e0acfbe17.mp3",
+  "Play Again": "30642bc384b9.mp3",
+  "Save": "2d689e6ad6d9.mp3",
+  "Cancel": "9aec501dd5d1.mp3",
+  "Back": "faea3e04f811.mp3",
+  "Confirm": "9ed3564a4ac5.mp3",
+  "Delete": "9e1c4e9cd112.mp3",
+  "Close": "f29e11b8f53c.mp3",
+  "Search": "d81af567b54f.mp3",
+  "Continue": "67e3d0d89396.mp3",
+  "Log In to Your Account": "195cda5dc086.mp3",
+  "Create a New Account": "4dea7af5a2d5.mp3",
+  "Email": "a8b7796e2dec.mp3",
+  "Password": "2872336cf314.mp3",
+  "Confirm password": "a3b0a7f4cf74.mp3",
+  "Full name": "dc3bb640a2d1.mp3",
+  "Age": "75c2cedeaca9.mp3",
+  "Forgot password?": "ebafc86c2144.mp3",
+  "Reset Your Password": "9b1f9f7145f5.mp3",
+  "Enter your email.": "65a2c2034125.mp3",
+  "We will send you a link to set a new password.": "702e7830e5c3.mp3",
+  "Send Link": "b63ae2e42235.mp3",
+  "A link has been sent to your email.": "bab6d2ef4189.mp3",
+  "Please check your inbox.": "b0bbc1595f4b.mp3",
+  "Don't have an account?": "27f45b3fa91a.mp3",
+  "Already have an account?": "dab77e493001.mp3",
+  "Show password": "23ddac6df6ab.mp3",
+  "Account created successfully!": "a7f8b7bf0afb.mp3",
+  "Passwords do not match.": "4563a11847e8.mp3",
+  "Please enter a valid age.": "ed02de31f170.mp3",
+  "This field is required.": "84fda092c190.mp3",
+  "That email address does not look right.": "3a8769839c36.mp3",
+  "Email or password is incorrect.": "5b22bd5c2385.mp3",
+  "This email is already registered.": "7f71a6f43519.mp3",
+  "At least 6 characters.": "c3c98c001654.mp3",
+  "Password must be at least 6 characters.": "fc835dae8b5f.mp3",
+  "Too many tries.": "47545e4939cc.mp3",
+  "Please wait and try again.": "232a8f387277.mp3",
+  "No internet connection.": "1295cccce5a2.mp3",
+  "Sorry, something went wrong.": "f4443eeb68a6.mp3",
+  "Please try again.": "40c3cec2c821.mp3",
+  "Required step for new users": "81ca8ff7754d.mp3",
+  "Before you start": "48f7330d10cf.mp3",
+  "Please read these important points.": "f3c167f4593e.mp3",
+  "Suggestions in CogniCare are suggestions only, not medical advice.": "324005950574.mp3",
+  "It is not a diagnosis and does not replace a doctor.": "a71a5266ec5f.mp3",
+  "These activities help keep the minds of older adults active.": "81813ef75ab2.mp3",
+  "Suggestions may differ from the opinion of an expert.": "e3b0cbe30ced.mp3",
+  "I understand and agree": "5c9dd92aab32.mp3",
+  "The button works after you tick the box above.": "5833407dba1e.mp3",
+  "Suggestions only.": "9222ae5d0088.mp3",
+  "Not medical advice and not a diagnosis.": "17502d85844a.mp3",
+  "Read the disclaimer again": "e34e5febb1cf.mp3",
+  "Memory": "c1b5d4c34e20.mp3",
+  "Attention": "348cd8355b75.mp3",
+  "Brain Speed": "c3265c14ec93.mp3",
+  "Remember and find pairs": "bd662bc662c7.mp3",
+  "Focus and find the target": "35df3fb7d680.mp3",
+  "React quickly": "a6bb9e8fae4a.mp3",
+  "Card Pairs": "52a59ae6e4d4.mp3",
+  "Find the Target": "8b71c34f6645.mp3",
+  "Quick Tap": "0ccd4651f70c.mp3",
+  "Where should we start?": "35e9b0038f68.mp3",
+  "Pick one.": "a1a373744110.mp3",
+  "You can change it at any time.": "6828886db3a7.mp3",
+  "Not sure?": "d6de54a82ca0.mp3",
+  "Suggest one for me": "4d36fa04bf28.mp3",
+  "First, all the cards are shown.": "75a7fcdbf162.mp3",
+  "Remember where they are, then the cards turn over.": "1f711b564b6e.mp3",
+  "Tap two cards to find the pairs.": "df3c0383dca9.mp3",
+  "There is no time limit.": "06d2b723beec.mp3",
+  "About this game": "52a99ff4bca6.mp3",
+  "Next": "685bdc9eb682.mp3",
+  "This game is designed to practise your visual memory.": "5d0549cf5157.mp3",
+  "Look at the cards shown, remember where they are, then match each pair.": "3eee50eeea3c.mp3",
+  "It is not a test and there is no time limit.": "12296033d981.mp3",
+  "You can play calmly and rest at any time.": "b6de5f9c6f0b.mp3",
+  "Look at these cards and remember them.": "5e5cd3d31c59.mp3",
+  "Press the button when you are ready.": "ec4fbf7a2a8f.mp3",
+  "I remember them, turn the cards over": "50f3fe1064e6.mp3",
+  "Now find the pairs.": "908b28d6f211.mp3",
+  "Card board": "3ed16e639338.mp3",
+  "A match!": "a86f1620a1f8.mp3",
+  "Not a match.": "20d95e77864d.mp3",
+  "Try again.": "6331112e88c0.mp3",
+  "Well done!": "947d8573e425.mp3",
+  "You found every pair.": "0cf359938ed8.mp3",
+  "That's okay.": "f68dd217b41a.mp3",
+  "circle": "6bcd86498267.mp3",
+  "square": "ef12939ec51a.mp3",
+  "triangle": "97e3c0d59ad3.mp3",
+  "star": "7cc936bfe2fe.mp3",
+  "heart": "640716fc7cd4.mp3",
+  "moon": "dc0f12bf8ec2.mp3",
+  "sun": "e53351e494d6.mp3",
+  "leaf": "8cd47bb335e2.mp3",
+  "BLACK": "c582dd3e2744.mp3",
+  "BLUE": "0703ec546bbf.mp3",
+  "GREEN": "d46c8b57e89d.mp3",
+  "ORANGE": "e5a6fe7ea328.mp3",
+  "PURPLE": "b0ddddd08f35.mp3",
+  "A colour word will be shown.": "0c66cbaa754f.mp3",
+  "Press the button that matches the COLOUR OF THE TEXT, not what the word says.": "060a972024f9.mp3",
+  "This game is designed to practise your focus.": "b22e3cf0244e.mp3",
+  "Look carefully at the colours and ignore words that may be confusing.": "da20d11bf597.mp3",
+  "A shape will be shown with a word inside it.": "c3a5e93c107d.mp3",
+  "Press the button that matches the BORDER COLOUR of the shape, and ignore the word inside.": "87939a7f6143.mp3",
+  "Press the colour of the TEXT": "c3671240e40a.mp3",
+  "Press the colour of the BORDER": "f64f9d84979e.mp3",
+  "Example: the word BLACK written in blue.": "4cf3439b6ae7.mp3",
+  "Press BLUE.": "705a5e075e70.mp3",
+  "Example: a shape with a blue border and the word BLACK inside.": "c6611c3c013c.mp3",
+  "Colour buttons": "b4e0be72a252.mp3",
+  "Correct!": "178e7883e112.mp3",
+  "Well done.": "fffaa30828a6.mp3",
+  "Not that one.": "8469936a6db6.mp3",
+  "Let's keep going.": "d4026ea51d84.mp3",
+  "All rounds finished.": "b18919ba9f16.mp3",
+  "Remember which ones.": "6cf11c5b563c.mp3",
+  "Then all the bubbles look the same and move, so follow the marked bubbles with your eyes.": "77cf7f87859f.mp3",
+  "When they stop, tap the bubbles you followed.": "626c11faceac.mp3",
+  "You can rest before each round.": "aba3780fc03d.mp3",
+  "This game is designed to practise your focus and eye tracking.": "ed565890aa7b.mp3",
+  "Follow the marked bubbles as they move.": "82dc0d687482.mp3",
+  "It is not a test and you can rest before each round.": "03070e488a58.mp3",
+  "Bubble area": "7f2dcfb5f624.mp3",
+  "Remember the marked bubbles.": "12700c66d41c.mp3",
+  "Follow those bubbles with your eyes.": "ba2ee03fb6d4.mp3",
+  "I remember them, start moving": "9439b00f6066.mp3",
+  "Check my answer": "52719dadba5d.mp3",
+  "All correct.": "09d928c1a73e.mp3",
+  "Today's practice: just 5 minutes.": "88da2cd49a23.mp3",
+  "Suggestion for you": "456bad6c2e78.mp3",
+  "It is only a suggestion.": "3db51afd6808.mp3",
+  "Your progress": "f7ef38f5ec35.mp3",
+  "Getting better": "67499dd4b90d.mp3",
+  "Steady": "10f6ee7504c7.mp3",
+  "Just starting": "d0a537d5e541.mp3",
+  "By category": "1b45259dd5c4.mp3",
+  "Why": "956f1b1855c0.mp3",
+  "How levels change": "f9a1e4a076b1.mp3",
+  "Go up one level when accuracy is 80% or more in 3 sessions.": "3a24cf4c2a07.mp3",
+  "Go down one level when it is below 50%.": "8866768c2605.mp3",
+  "How the AI works": "87025cf33e71.mp3",
+  "CogniCare uses simple rules, not a diagnosis.": "90c35f651ced.mp3",
+  "It looks at accuracy, level and when you last played, then suggests one game.": "6a9eb806a6ed.mp3",
+  "It can be wrong and is only a suggestion.": "97a1f299c950.mp3",
+  "You chose this category when you started.": "720729b8bb72.mp3",
+  "Let's start with an easy game.": "9ca2b154eaf5.mp3",
+  "The last session was a bit hard.": "e3e8372b92a4.mp3",
+  "Try another game first.": "24ff1b3fb364.mp3",
+  "One more good session to go up a level.": "3cfd8f9f31c0.mp3",
+  "It has been a few days.": "ef15af9bf7df.mp3",
+  "Let's start gently.": "bea7de24be6f.mp3",
+  "You have not practised this game much.": "9f453ceb868c.mp3",
+  "Let's play more": "8fdba74bd81f.mp3",
+  "A little lower": "935c8517d34a.mp3",
+  "No sessions yet.": "8135d5319ae7.mp3",
+  "Start your first game.": "a2df2ee1d650.mp3",
+  "Highest level reached": "f8a9f1515819.mp3",
+  "Played today": "738776914e64.mp3",
+  "Not played yet": "a46d0ca1a48e.mp3",
+  "Your Settings": "2f6dbb0b0082.mp3",
+  "Profile": "5829ee0562dc.mp3",
+  "Profile updated successfully.": "dbe0c8443d0f.mp3",
+  "Language": "4418ab725b9c.mp3",
+  "Bahasa Malaysia": "68cb26a73581.mp3",
+  "English": "267b3a67335e.mp3",
+  "Small": "8bd8aa706e51.mp3",
+  "Medium": "cab0fe28d413.mp3",
+  "Large": "52b1e49b690d.mp3",
+  "Extra Large": "d10b5889bc84.mp3",
+  "High Contrast Mode": "a72e2f9ac0ce.mp3",
+  "Off": "2a4213fec18d.mp3",
+  "Sample text: This is your font size.": "9d9c46ef4e23.mp3",
+  "Member since": "d64ac6fd01d4.mp3",
+  "Voice assistant": "3fd02a324fdb.mp3",
+  "Account": "c6ce8766bc45.mp3",
+  "Link Elderly User": "eea82e5ad928.mp3",
+  "Enter the email of the elderly user you want to follow.": "8998b8da2dc0.mp3",
+  "Elderly user's email": "ecfc5cee183f.mp3",
+  "Link": "451b9b206b5c.mp3",
+  "No elderly user found with this email.": "599b8b60dc42.mp3",
+  "Linked Elderly Users": "1a734170c722.mp3",
+  "No elderly users linked yet.": "93fc42e1eb0e.mp3",
+  "Remove Link": "ecc1888337fc.mp3",
+  "Select elderly user": "1c34f05470ba.mp3",
+  "Link a caregiver": "17a922aa11e7.mp3",
+  "Share your progress with a family member.": "9d0f551e2a56.mp3",
+  "You can remove the link at any time.": "c3930489778d.mp3",
+  "Caregiver's email": "fdf4ed9971f5.mp3",
+  "The caregiver must already be registered.": "b37244f51e57.mp3",
+  "Send link": "2a491b2def9f.mp3",
+  "Your caregivers": "b01e5ca9d655.mp3",
+  "Choose a Game": "0d630f3c3365.mp3",
+  "Start Game": "771b95843c35.mp3",
+  "End Game": "a8bf09588b5e.mp3",
+  "Score": "4ac0e56d9f3b.mp3",
+  "Level": "b13af83dc0b7.mp3",
+  "Correct": "50179bc319bb.mp3",
+  "Wrong": "0a01a9c692cb.mp3",
+  "Round": "c6462f46f1cc.mp3",
+  "Game Over": "43bcd83d05f6.mp3",
+  "How to Play": "82c443225581.mp3",
+  "Instructions": "4b7006d1c556.mp3",
+  "Hint": "b53f73548fe3.mp3",
+  "Time": "2a8a0998c137.mp3",
+  "seconds": "6937412c4ccf.mp3",
+  "Your score has been saved.": "80fafdaa90ad.mp3",
+  "Score could not be saved.": "99a3127eca76.mp3",
+  "Please check your internet connection.": "50406ecd7698.mp3",
+  "Voice On": "9a447f55f8f3.mp3",
+  "Voice Off": "d2f852939049.mp3",
+  "Read Aloud": "6defc7ae848a.mp3",
+  "Listening...": "511349918ccd.mp3",
+  "Say \"Start\" to begin.": "77645e0136c0.mp3",
+  "Pause": "1c85b68c0b9e.mp3",
+  "Resume": "a0482bc6e778.mp3",
+  "Game paused": "d0e5e7e863bf.mp3",
+  "Take your time.": "9a5d941e2784.mp3",
+  "Press Resume when you are ready.": "1842f30ac44e.mp3",
+  "This round will restart with a new number.": "60e3da61bdf3.mp3",
+  "Finish": "8f7cbbf54265.mp3",
+  "Practice Round": "0f199a74cd23.mp3",
+  "This practice does not count towards your score and has no time pressure.": "9b88e1816d74.mp3",
+  "First time?": "6eef432991ec.mp3",
+  "Try a short practice first so it is easier to understand.": "9af6f1098f38.mp3",
+  "Look at this number and remember it.": "721de85d3f68.mp3",
+  "Then press Next.": "4d43ef7f5c33.mp3",
+  "Answer: YES.": "4487ea145d4f.mp3",
+  "Answer: NO.": "93364c45c864.mp3",
+  "You know how to play now.": "47915fe0cbf4.mp3",
+  "Press Start Game when you are ready.": "586e9e2931fb.mp3",
+  "Skip": "ba3efabddd7e.mp3",
+  "Accuracy": "35cfaac3926a.mp3",
+  "Highest level": "24d385263660.mp3",
+  "Average answer time": "b29f8c1c02c7.mp3",
+  "End the game now?": "5e899eff922c.mp3",
+  "Your score so far will be saved.": "e0925e9c8378.mp3",
+  "Your Progress": "224a60c6ab33.mp3",
+  "Total Games": "4f7ffeab48a3.mp3",
+  "Average Score": "0ae353f8a39d.mp3",
+  "Best Score": "22c341dd8cf3.mp3",
+  "Filter by Game Type": "aaacb3c9b356.mp3",
+  "All Games": "17ebd7aa69a3.mp3",
+  "Score History": "7fb1a459c009.mp3",
+  "Scores Over Time": "12a73aa03bdf.mp3",
+  "Date": "e358115830cd.mp3",
+  "Game Type": "36107781fa5f.mp3",
+  "Difficulty": "934b3e0cea24.mp3",
+  "Duration": "15f767c49194.mp3",
+  "All Users' Progress": "9bbc7757cc57.mp3",
+  "User": "d215c8c36832.mp3",
+  "No data to show.": "0dde9ace3dd1.mp3",
+  "Admin Panel": "d6f5a1c5a321.mp3",
+  "All Users": "27152ce2e973.mp3",
+  "Delete User": "e347ce0daa29.mp3",
+  "This cannot be undone.": "5b5ec6750ae6.mp3",
+  "User has been deleted.": "9f518f5a4abb.mp3",
+  "System Logs": "8e8c6d5c886d.mp3",
+  "System Performance": "40b4c9b42be4.mp3",
+  "System Configuration": "3d4fbe86173b.mp3",
+  "Action": "a189c0efafcd.mp3",
+  "Details": "fea4e643e9a8.mp3",
+  "Total Users": "a281f770e74c.mp3",
+  "Total Game Sessions": "e463d1c8bcea.mp3",
+  "Active Players (7 days)": "c64038bad5bb.mp3",
+  "Database Response Time": "e24cf580eb48.mp3",
+  "Status": "cad6e90336f3.mp3",
+  "Name": "caa24ad1c4ae.mp3",
+  "Welcome to CogniCare.": "7557a894482f.mp3",
+  "Let's start training your brain.": "63851e204f80.mp3",
+  "Great job!": "4541e4f8f013.mp3",
+  "Keep going!": "b081fec54f9a.mp3",
+  "Let's try again.": "ef52f581ad8a.mp3",
+  "Game over.": "d70031b48dd7.mp3",
+  "Your browser does not support voice.": "0bc644a0e08d.mp3",
+  "Listen": "bd194891331a.mp3",
+  "Stop": "0c41aa044249.mp3"
+ },
+ "templates": {
+  "bm": [
+   {
+    "sentence": "Selamat datang, {name}!",
+    "parts": [
+     {
+      "orig": "Selamat datang, ",
+      "file": "45f94c0623da.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": "!",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Tahap {n}: {cards} kad",
+    "parts": [
+     {
+      "orig": "Tahap ",
+      "file": "494b177ba645.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ": ",
+      "file": null
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " kad",
+      "file": "68b4c567b850.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Cubaan: {n}",
+    "parts": [
+     {
+      "orig": "Cubaan: ",
+      "file": "3140df2525e6.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Pasangan: {found} daripada {total}",
+    "parts": [
+     {
+      "orig": "Pasangan: ",
+      "file": "c2b61ea56ad4.mp3"
+     },
+     {
+      "slot": "found",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Kad {n}, tertutup",
+    "parts": [
+     {
+      "orig": "Kad ",
+      "file": "4a2e8c01a695.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", tertutup",
+      "file": "64b9cfeb5540.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kad {n}: {name}",
+    "parts": [
+     {
+      "orig": "Kad ",
+      "file": "4a2e8c01a695.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ": ",
+      "file": null
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Ketepatan: {n}%",
+    "parts": [
+     {
+      "orig": "Ketepatan: ",
+      "file": "8bdcb6056533.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": "%",
+      "file": "b99d5434ee6e.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Masa: {n} saat",
+    "parts": [
+     {
+      "orig": "Masa: ",
+      "file": "21e08b261f3e.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " saat",
+      "file": "fb251fda97d8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kali seterusnya kita cuba {cards} kad.",
+    "parts": [
+     {
+      "orig": "Kali seterusnya kita cuba ",
+      "file": "0edd463b221e.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " kad.",
+      "file": "3008e10181a4.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kita kekalkan {cards} kad dahulu.",
+    "parts": [
+     {
+      "orig": "Kita kekalkan ",
+      "file": "191ab3057bf8.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " kad dahulu.",
+      "file": "ed2543186cc5.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kita cuba {cards} kad.",
+    "parts": [
+     {
+      "orig": "Kita cuba ",
+      "file": "f7beeb2d46e3.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " kad.",
+      "file": "3008e10181a4.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Ada {rounds} pusingan.",
+    "parts": [
+     {
+      "orig": "Ada ",
+      "file": "f8381dfd4230.mp3"
+     },
+     {
+      "slot": "rounds",
+      "skip": false
+     },
+     {
+      "orig": " pusingan.",
+      "file": "e47a564df428.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Tahap {n} daripada {total}",
+    "parts": [
+     {
+      "orig": "Tahap ",
+      "file": "494b177ba645.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Pusingan {n} daripada {total}",
+    "parts": [
+     {
+      "orig": "Pusingan ",
+      "file": "98e27d245c67.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Betul: {right} daripada {total}",
+    "parts": [
+     {
+      "orig": "Betul: ",
+      "file": "1d8152dd46dd.mp3"
+     },
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Purata masa menjawab: {n} saat",
+    "parts": [
+     {
+      "orig": "Purata masa menjawab: ",
+      "file": "571b818d3c94.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " saat",
+      "file": "fb251fda97d8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kali seterusnya kita cuba tahap {n}.",
+    "parts": [
+     {
+      "orig": "Kali seterusnya kita cuba tahap ",
+      "file": "c6ca5d9c36d8.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Kita kekalkan tahap {n} dahulu.",
+    "parts": [
+     {
+      "orig": "Kita kekalkan tahap ",
+      "file": "45d3053e8161.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " dahulu.",
+      "file": "5be74e274349.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Kita cuba tahap {n}.",
+    "parts": [
+     {
+      "orig": "Kita cuba tahap ",
+      "file": "20fee7ff0875.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Beberapa gelembung akan dipaparkan dan {targets} daripadanya ditanda.",
+    "parts": [
+     {
+      "orig": "Beberapa gelembung akan dipaparkan dan ",
+      "file": "af84dd639da3.mp3"
+     },
+     {
+      "slot": "targets",
+      "skip": false
+     },
+     {
+      "orig": " daripadanya ditanda.",
+      "file": "2cc916c8f08f.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Tahap {n} daripada {total}: jejak {targets} daripada {bubbles} gelembung",
+    "parts": [
+     {
+      "orig": "Tahap ",
+      "file": "494b177ba645.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     },
+     {
+      "orig": ": jejak ",
+      "file": "eba943294c0f.mp3"
+     },
+     {
+      "slot": "targets",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "bubbles",
+      "skip": false
+     },
+     {
+      "orig": " gelembung",
+      "file": "ef6ecd99bc93.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Ketik {n} gelembung yang tadi bertanda.",
+    "parts": [
+     {
+      "orig": "Ketik ",
+      "file": "1348190f0572.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " gelembung yang tadi bertanda.",
+      "file": "4c42e04a25d0.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Gelembung {n}",
+    "parts": [
+     {
+      "orig": "Gelembung ",
+      "file": "f30b9bc11246.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Gelembung {n}, bertanda",
+    "parts": [
+     {
+      "orig": "Gelembung ",
+      "file": "f30b9bc11246.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", bertanda",
+      "file": "effdb6efa153.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Gelembung {n}, dipilih",
+    "parts": [
+     {
+      "orig": "Gelembung ",
+      "file": "f30b9bc11246.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", dipilih",
+      "file": "79168e6576a2.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Dipilih: {a} daripada {n}",
+    "parts": [
+     {
+      "orig": "Dipilih: ",
+      "file": "792efae0a9f1.mp3"
+     },
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Sila pilih {n} gelembung dahulu.",
+    "parts": [
+     {
+      "orig": "Sila pilih ",
+      "file": "1fc95015d475.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " gelembung dahulu.",
+      "file": "2b2fbbb0351a.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{right} daripada {n} betul.",
+    "parts": [
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " betul.",
+      "file": "28ded3e51134.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Betul: {right} daripada {total} gelembung",
+    "parts": [
+     {
+      "orig": "Betul: ",
+      "file": "1d8152dd46dd.mp3"
+     },
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     },
+     {
+      "orig": " gelembung",
+      "file": "ef6ecd99bc93.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Purata masa memilih: {n} saat",
+    "parts": [
+     {
+      "orig": "Purata masa memilih: ",
+      "file": "4828f4c73a1b.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " saat",
+      "file": "fb251fda97d8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Selamat pagi, {name}",
+    "parts": [
+     {
+      "orig": "Selamat pagi, ",
+      "file": "c98e16ca26f9.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Selamat tengah hari, {name}",
+    "parts": [
+     {
+      "orig": "Selamat tengah hari, ",
+      "file": "b70046039691.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Selamat petang, {name}",
+    "parts": [
+     {
+      "orig": "Selamat petang, ",
+      "file": "f0bcabc72a64.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Cuba {category} hari ini.",
+    "parts": [
+     {
+      "orig": "Cuba ",
+      "file": "1271f9fcded2.mp3"
+     },
+     {
+      "slot": "category",
+      "skip": false
+     },
+     {
+      "orig": " hari ini.",
+      "file": "bc128683413d.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Ketepatan {n}%",
+    "parts": [
+     {
+      "orig": "Ketepatan ",
+      "file": "8bdcb6056533.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": "%",
+      "file": "b99d5434ee6e.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Anda bermain {days} hari berturut-turut.",
+    "parts": [
+     {
+      "orig": "Anda bermain ",
+      "file": "fa361d8a384b.mp3"
+     },
+     {
+      "slot": "days",
+      "skip": false
+     },
+     {
+      "orig": " hari berturut-turut.",
+      "file": "08f168dcd6a9.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{n} sesi dimainkan",
+    "parts": [
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " sesi dimainkan",
+      "file": "dfe992e4464d.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{n} daripada 3 sesi baik untuk naik tahap",
+    "parts": [
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " daripada 3 sesi baik untuk naik tahap",
+      "file": "cbab11886fe8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Purata masa tindak balas: {n} saat",
+    "parts": [
+     {
+      "orig": "Purata masa tindak balas: ",
+      "file": "1d3cefc15155.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " saat",
+      "file": "fb251fda97d8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Dimainkan {n} hari lalu",
+    "parts": [
+     {
+      "orig": "Dimainkan ",
+      "file": "4a880e2aa4e9.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " hari lalu",
+      "file": "2d806edf3c6d.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Berjaya dipautkan dengan {name}.",
+    "parts": [
+     {
+      "orig": "Berjaya dipautkan dengan ",
+      "file": "3346ee0bca0d.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Pusingan {current} daripada {total}",
+    "parts": [
+     {
+      "orig": "Pusingan ",
+      "file": "98e27d245c67.mp3"
+     },
+     {
+      "slot": "current",
+      "skip": false
+     },
+     {
+      "orig": " daripada ",
+      "file": "816e84f1b7d1.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Markah akhir anda: {score}",
+    "parts": [
+     {
+      "orig": "Markah akhir anda: ",
+      "file": "75d72f12d112.mp3"
+     },
+     {
+      "slot": "score",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "{a} sama dengan nombor tadi ({b}).",
+    "parts": [
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " sama dengan nombor tadi (",
+      "file": "3cf974891ebd.mp3"
+     },
+     {
+      "slot": "b",
+      "skip": false
+     },
+     {
+      "orig": ").",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "{a} tidak sama dengan nombor tadi ({b}).",
+    "parts": [
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " tidak sama dengan nombor tadi (",
+      "file": "7e423644934c.mp3"
+     },
+     {
+      "slot": "b",
+      "skip": false
+     },
+     {
+      "orig": ").",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Melihat kemajuan: {name}",
+    "parts": [
+     {
+      "orig": "Melihat kemajuan: ",
+      "file": "45a8b71aad68.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Adakah anda pasti mahu memadam {name}?",
+    "parts": [
+     {
+      "orig": "Adakah anda pasti mahu memadam ",
+      "file": "3d00761c2cd9.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": "?",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Anda telah bermain {days} hari berturut-turut!",
+    "parts": [
+     {
+      "orig": "Anda telah bermain ",
+      "file": "9e932b0d45e5.mp3"
+     },
+     {
+      "slot": "days",
+      "skip": false
+     },
+     {
+      "orig": " hari berturut-turut!",
+      "file": "14fff20e32bc.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Markah anda ialah {score}.",
+    "parts": [
+     {
+      "orig": "Markah anda ialah ",
+      "file": "ce20431207d8.mp3"
+     },
+     {
+      "slot": "score",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Sila tekan butang {button}.",
+    "parts": [
+     {
+      "orig": "Sila tekan butang ",
+      "file": "391df97ec171.mp3"
+     },
+     {
+      "slot": "button",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   }
+  ],
+  "en": [
+   {
+    "sentence": "Welcome, {name}!",
+    "parts": [
+     {
+      "orig": "Welcome, ",
+      "file": "f0bf840d6bf2.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": "!",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Level {n}: {cards} cards",
+    "parts": [
+     {
+      "orig": "Level ",
+      "file": "b13af83dc0b7.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ": ",
+      "file": null
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " cards",
+      "file": "593ac3927489.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Tries: {n}",
+    "parts": [
+     {
+      "orig": "Tries: ",
+      "file": "6aa2e20ecb21.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Pairs: {found} of {total}",
+    "parts": [
+     {
+      "orig": "Pairs: ",
+      "file": "73fd223b09d1.mp3"
+     },
+     {
+      "slot": "found",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Card {n}, face down",
+    "parts": [
+     {
+      "orig": "Card ",
+      "file": "6bb5d35b4b2b.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", face down",
+      "file": "4bdb68bbff69.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Card {n}: {name}",
+    "parts": [
+     {
+      "orig": "Card ",
+      "file": "6bb5d35b4b2b.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ": ",
+      "file": null
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Accuracy: {n}%",
+    "parts": [
+     {
+      "orig": "Accuracy: ",
+      "file": "35cfaac3926a.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": "%",
+      "file": "db5bd76edfdf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Time: {n} seconds",
+    "parts": [
+     {
+      "orig": "Time: ",
+      "file": "2a8a0998c137.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " seconds",
+      "file": "6937412c4ccf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Next time we will try {cards} cards.",
+    "parts": [
+     {
+      "orig": "Next time we will try ",
+      "file": "91e36a3d5e42.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " cards.",
+      "file": "04d2b38ae602.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "We will stay with {cards} cards for now.",
+    "parts": [
+     {
+      "orig": "We will stay with ",
+      "file": "6741f9bfa16f.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " cards for now.",
+      "file": "e739698f2176.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "We will try {cards} cards.",
+    "parts": [
+     {
+      "orig": "We will try ",
+      "file": "474d60a7779f.mp3"
+     },
+     {
+      "slot": "cards",
+      "skip": false
+     },
+     {
+      "orig": " cards.",
+      "file": "04d2b38ae602.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "There are {rounds} rounds.",
+    "parts": [
+     {
+      "orig": "There are ",
+      "file": "3adff1681a08.mp3"
+     },
+     {
+      "slot": "rounds",
+      "skip": false
+     },
+     {
+      "orig": " rounds.",
+      "file": "c1273eb3db07.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Level {n} of {total}",
+    "parts": [
+     {
+      "orig": "Level ",
+      "file": "b13af83dc0b7.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Round {n} of {total}",
+    "parts": [
+     {
+      "orig": "Round ",
+      "file": "c6462f46f1cc.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Correct: {right} of {total}",
+    "parts": [
+     {
+      "orig": "Correct: ",
+      "file": "50179bc319bb.mp3"
+     },
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Average answer time: {n} seconds",
+    "parts": [
+     {
+      "orig": "Average answer time: ",
+      "file": "b29f8c1c02c7.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " seconds",
+      "file": "6937412c4ccf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Next time we will try level {n}.",
+    "parts": [
+     {
+      "orig": "Next time we will try level ",
+      "file": "4e7e4dfe8f6e.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "We will stay at level {n} for now.",
+    "parts": [
+     {
+      "orig": "We will stay at level ",
+      "file": "51e9a046dca2.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " for now.",
+      "file": "aa86cc41961b.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "We will try level {n}.",
+    "parts": [
+     {
+      "orig": "We will try level ",
+      "file": "934565141a42.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Some bubbles will be shown and {targets} of them are marked.",
+    "parts": [
+     {
+      "orig": "Some bubbles will be shown and ",
+      "file": "7479eba12423.mp3"
+     },
+     {
+      "slot": "targets",
+      "skip": false
+     },
+     {
+      "orig": " of them are marked.",
+      "file": "0f61c14803a4.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Level {n} of {total}: track {targets} of {bubbles} bubbles",
+    "parts": [
+     {
+      "orig": "Level ",
+      "file": "b13af83dc0b7.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     },
+     {
+      "orig": ": track ",
+      "file": "74ec327f23ba.mp3"
+     },
+     {
+      "slot": "targets",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "bubbles",
+      "skip": false
+     },
+     {
+      "orig": " bubbles",
+      "file": "3130291073dd.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Tap the {n} bubbles that were marked.",
+    "parts": [
+     {
+      "orig": "Tap the ",
+      "file": "203fc54f7ad4.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " bubbles that were marked.",
+      "file": "f6c4ce55cab5.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Bubble {n}",
+    "parts": [
+     {
+      "orig": "Bubble ",
+      "file": "851d6a9c3cb4.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Bubble {n}, marked",
+    "parts": [
+     {
+      "orig": "Bubble ",
+      "file": "851d6a9c3cb4.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", marked",
+      "file": "c93ce8f96c5c.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Bubble {n}, chosen",
+    "parts": [
+     {
+      "orig": "Bubble ",
+      "file": "851d6a9c3cb4.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": ", chosen",
+      "file": "08d27b2b149a.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Chosen: {a} of {n}",
+    "parts": [
+     {
+      "orig": "Chosen: ",
+      "file": "c3644c11bca3.mp3"
+     },
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Please choose {n} bubbles first.",
+    "parts": [
+     {
+      "orig": "Please choose ",
+      "file": "5b3086a6fd05.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " bubbles first.",
+      "file": "665c409193eb.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{right} of {n} correct.",
+    "parts": [
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " correct.",
+      "file": "2a806b33345b.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Correct: {right} of {total} bubbles",
+    "parts": [
+     {
+      "orig": "Correct: ",
+      "file": "50179bc319bb.mp3"
+     },
+     {
+      "slot": "right",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     },
+     {
+      "orig": " bubbles",
+      "file": "3130291073dd.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Average time to choose: {n} seconds",
+    "parts": [
+     {
+      "orig": "Average time to choose: ",
+      "file": "f251adf41369.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " seconds",
+      "file": "6937412c4ccf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Good morning, {name}",
+    "parts": [
+     {
+      "orig": "Good morning, ",
+      "file": "3e0f305cc83f.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Good afternoon, {name}",
+    "parts": [
+     {
+      "orig": "Good afternoon, ",
+      "file": "e4b28c782649.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Good evening, {name}",
+    "parts": [
+     {
+      "orig": "Good evening, ",
+      "file": "e14a33a8fa09.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Try {category} today.",
+    "parts": [
+     {
+      "orig": "Try ",
+      "file": "9a9f319039fc.mp3"
+     },
+     {
+      "slot": "category",
+      "skip": false
+     },
+     {
+      "orig": " today.",
+      "file": "3a1a05f8b2e9.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Accuracy {n}%",
+    "parts": [
+     {
+      "orig": "Accuracy ",
+      "file": "35cfaac3926a.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": "%",
+      "file": "db5bd76edfdf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "You played {days} days in a row.",
+    "parts": [
+     {
+      "orig": "You played ",
+      "file": "24ac43cd8d8d.mp3"
+     },
+     {
+      "slot": "days",
+      "skip": false
+     },
+     {
+      "orig": " days in a row.",
+      "file": "67292f210f3a.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{n} sessions played",
+    "parts": [
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " sessions played",
+      "file": "f467b82701e7.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "{n} of 3 good sessions to go up a level",
+    "parts": [
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " of 3 good sessions to go up a level",
+      "file": "affef0f5dda9.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Average reaction time: {n} seconds",
+    "parts": [
+     {
+      "orig": "Average reaction time: ",
+      "file": "9261a997b814.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " seconds",
+      "file": "6937412c4ccf.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Played {n} days ago",
+    "parts": [
+     {
+      "orig": "Played ",
+      "file": "21ea6b6ad9a8.mp3"
+     },
+     {
+      "slot": "n",
+      "skip": false
+     },
+     {
+      "orig": " days ago",
+      "file": "f8901fa52b92.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Successfully linked with {name}.",
+    "parts": [
+     {
+      "orig": "Successfully linked with ",
+      "file": "38d4e19aff46.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Round {current} of {total}",
+    "parts": [
+     {
+      "orig": "Round ",
+      "file": "c6462f46f1cc.mp3"
+     },
+     {
+      "slot": "current",
+      "skip": false
+     },
+     {
+      "orig": " of ",
+      "file": "4de42717ec89.mp3"
+     },
+     {
+      "slot": "total",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "Your final score: {score}",
+    "parts": [
+     {
+      "orig": "Your final score: ",
+      "file": "306d3a60425c.mp3"
+     },
+     {
+      "slot": "score",
+      "skip": false
+     }
+    ]
+   },
+   {
+    "sentence": "{a} is the same as the last number ({b}).",
+    "parts": [
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " is the same as the last number (",
+      "file": "885470a0f13d.mp3"
+     },
+     {
+      "slot": "b",
+      "skip": false
+     },
+     {
+      "orig": ").",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "{a} is not the same as the last number ({b}).",
+    "parts": [
+     {
+      "slot": "a",
+      "skip": false
+     },
+     {
+      "orig": " is not the same as the last number (",
+      "file": "c986861b26cb.mp3"
+     },
+     {
+      "slot": "b",
+      "skip": false
+     },
+     {
+      "orig": ").",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Viewing progress of: {name}",
+    "parts": [
+     {
+      "orig": "Viewing progress of: ",
+      "file": "626942511146.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     }
+    ]
+   },
+   {
+    "sentence": "Are you sure you want to delete {name}?",
+    "parts": [
+     {
+      "orig": "Are you sure you want to delete ",
+      "file": "8ece6a4d26e2.mp3"
+     },
+     {
+      "slot": "name",
+      "skip": true
+     },
+     {
+      "orig": "?",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "You've played {days} days in a row!",
+    "parts": [
+     {
+      "orig": "You've played ",
+      "file": "b030bd36cd07.mp3"
+     },
+     {
+      "slot": "days",
+      "skip": false
+     },
+     {
+      "orig": " days in a row!",
+      "file": "58d96fe73cb8.mp3"
+     }
+    ]
+   },
+   {
+    "sentence": "Your score is {score}.",
+    "parts": [
+     {
+      "orig": "Your score is ",
+      "file": "bbc9e35eb959.mp3"
+     },
+     {
+      "slot": "score",
+      "skip": false
+     },
+     {
+      "orig": ".",
+      "file": null
+     }
+    ]
+   },
+   {
+    "sentence": "Please press the {button} button.",
+    "parts": [
+     {
+      "orig": "Please press the ",
+      "file": "24b7996dd9a0.mp3"
+     },
+     {
+      "slot": "button",
+      "skip": false
+     },
+     {
+      "orig": " button.",
+      "file": "3928272b53d2.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ "num": {
+  "bm": {
+   "0": "b8b46e4f7051.mp3",
+   "1": "429240a76190.mp3",
+   "2": "af61644ac165.mp3",
+   "3": "2484598cb004.mp3",
+   "4": "b11b74a5fbbf.mp3",
+   "5": "46a73172fe77.mp3",
+   "6": "9bf8e5c99af0.mp3",
+   "7": "36889ae00a05.mp3",
+   "8": "b37b4afdde3d.mp3",
+   "9": "2f7593f06f11.mp3",
+   "10": "b131cd8e2043.mp3",
+   "11": "4465173a4173.mp3",
+   "12": "4406dc8ccb3d.mp3",
+   "13": "c79aafc1e1d2.mp3",
+   "14": "f821441fa354.mp3",
+   "15": "7ccfb5b195c0.mp3",
+   "16": "557269c0ea01.mp3",
+   "17": "e162f864b19b.mp3",
+   "18": "d6549f78215f.mp3",
+   "19": "ffd0c97bee07.mp3",
+   "20": "86754c7623b3.mp3",
+   "21": "aa8cb5d62ad3.mp3",
+   "22": "a9c2f4a9cf49.mp3",
+   "23": "f13729bd735b.mp3",
+   "24": "3ce426ca93d9.mp3",
+   "25": "49bbd5a18c88.mp3",
+   "26": "fd11235aeedb.mp3",
+   "27": "37b4ad70b928.mp3",
+   "28": "bea5bf2aba27.mp3",
+   "29": "fb04223b971c.mp3",
+   "30": "35b71c5726e4.mp3",
+   "31": "a679a23e4134.mp3",
+   "32": "c919f55f114e.mp3",
+   "33": "2da705c54cbe.mp3",
+   "34": "2a4d4b08f4aa.mp3",
+   "35": "a5b4d8a5b717.mp3",
+   "36": "f71f3978b102.mp3",
+   "37": "f7dd4966b405.mp3",
+   "38": "9457b774fa23.mp3",
+   "39": "d2fe76af5324.mp3",
+   "40": "39d14cb54899.mp3",
+   "41": "098e8cd2833b.mp3",
+   "42": "67359b8d706f.mp3",
+   "43": "012978fa830e.mp3",
+   "44": "f6903e2c4839.mp3",
+   "45": "ffd3a78807a8.mp3",
+   "46": "b67cc655cfb4.mp3",
+   "47": "e85448f4a5f2.mp3",
+   "48": "3865e9b22bf1.mp3",
+   "49": "aae21994354c.mp3",
+   "50": "0e8f1b9f2b67.mp3",
+   "51": "45b49939fbdf.mp3",
+   "52": "39340b5ae1f2.mp3",
+   "53": "a3ee61b2792b.mp3",
+   "54": "db2b01ea860b.mp3",
+   "55": "df2469de2523.mp3",
+   "56": "2863662c8f63.mp3",
+   "57": "a4f71e82554a.mp3",
+   "58": "33baece8df95.mp3",
+   "59": "87b4e483cf00.mp3",
+   "60": "09fa13717ede.mp3",
+   "61": "655d17668e7a.mp3",
+   "62": "9929f3fbe844.mp3",
+   "63": "fd68e518c711.mp3",
+   "64": "4ca53e393660.mp3",
+   "65": "823f6318a761.mp3",
+   "66": "c98b25cc823e.mp3",
+   "67": "bb8d41665771.mp3",
+   "68": "910c50d75d66.mp3",
+   "69": "d5d3a70a6e17.mp3",
+   "70": "e3fc81999bff.mp3",
+   "71": "b2177466968d.mp3",
+   "72": "bd44263bcac9.mp3",
+   "73": "57987f7b25e7.mp3",
+   "74": "5910beda648c.mp3",
+   "75": "203f45fbfb28.mp3",
+   "76": "2683e22b0f8e.mp3",
+   "77": "5a7710f247d6.mp3",
+   "78": "c70ad5d4a1b7.mp3",
+   "79": "17eab28ef2a5.mp3",
+   "80": "e1ffa509d451.mp3",
+   "81": "f6cde59cb1a9.mp3",
+   "82": "04e5f48c1a52.mp3",
+   "83": "5055bd339b0b.mp3",
+   "84": "4a433376a64b.mp3",
+   "85": "cd26fcad597b.mp3",
+   "86": "36add0467b91.mp3",
+   "87": "1e32afd31add.mp3",
+   "88": "94cbed6ae825.mp3",
+   "89": "e123ae713962.mp3",
+   "90": "1ef4052f3016.mp3",
+   "91": "e1f108d52507.mp3",
+   "92": "ccce15e83591.mp3",
+   "93": "abd64ee9e7dc.mp3",
+   "94": "8bbe5db960fb.mp3",
+   "95": "07d82fa2c753.mp3",
+   "96": "5d6b60866260.mp3",
+   "97": "6bf1e05dcae8.mp3",
+   "98": "ae1d58ce1daa.mp3",
+   "99": "d090782665ef.mp3",
+   "100": "c4d6ec812514.mp3",
+   "point": "4375fa8941d6.mp3"
+  },
+  "en": {
+   "0": "38a964948e95.mp3",
+   "1": "5af247669b37.mp3",
+   "2": "acc9c120242a.mp3",
+   "3": "a3c44e606975.mp3",
+   "4": "73bd2ec2a9ae.mp3",
+   "5": "19b9acefd5da.mp3",
+   "6": "8f86a6f0f5d3.mp3",
+   "7": "305c91bee588.mp3",
+   "8": "c2bcef795c82.mp3",
+   "9": "ddba3136bf2c.mp3",
+   "10": "4b53d2219270.mp3",
+   "11": "559cd23e024d.mp3",
+   "12": "02848e0a3a0d.mp3",
+   "13": "b02f5cda4ad1.mp3",
+   "14": "8ee595629455.mp3",
+   "15": "99f3e48615b4.mp3",
+   "16": "01a81addfdcb.mp3",
+   "17": "ae185a00509a.mp3",
+   "18": "f9e95887c520.mp3",
+   "19": "103138069a06.mp3",
+   "20": "0bad6de373b0.mp3",
+   "21": "b1d471416bbb.mp3",
+   "22": "ccfb4406eebb.mp3",
+   "23": "acdecfb29ae6.mp3",
+   "24": "48417c86d332.mp3",
+   "25": "764b6424ec24.mp3",
+   "26": "82b83aefd718.mp3",
+   "27": "830d07f5a8e4.mp3",
+   "28": "c9a498516056.mp3",
+   "29": "a9debb4bea09.mp3",
+   "30": "62fdad96c2ad.mp3",
+   "31": "ab467059b41f.mp3",
+   "32": "0590e1f04e14.mp3",
+   "33": "e019ac11d658.mp3",
+   "34": "41968d67aba3.mp3",
+   "35": "6dda73157137.mp3",
+   "36": "c59885009b46.mp3",
+   "37": "0c05f8de3e90.mp3",
+   "38": "6fabb92e93c1.mp3",
+   "39": "385a371290da.mp3",
+   "40": "65858e8bfee5.mp3",
+   "41": "0edca49af0bc.mp3",
+   "42": "f2acdab16a0f.mp3",
+   "43": "5f6f9129ff9b.mp3",
+   "44": "ce65ab6f37b5.mp3",
+   "45": "4bc4633c582c.mp3",
+   "46": "08353ca4f6a8.mp3",
+   "47": "b53b70ed6a3d.mp3",
+   "48": "0a04a447ab14.mp3",
+   "49": "1095b03f17a2.mp3",
+   "50": "7d7ee1621ac6.mp3",
+   "51": "42945c969b78.mp3",
+   "52": "8f5f1fba6044.mp3",
+   "53": "4accca57594b.mp3",
+   "54": "f5448ac8f7c0.mp3",
+   "55": "bdbd8a08df5f.mp3",
+   "56": "5ba1432042fb.mp3",
+   "57": "6dc6b11c8822.mp3",
+   "58": "02f4d1a54b7d.mp3",
+   "59": "6dfaf71f49dc.mp3",
+   "60": "297a12e5ddbe.mp3",
+   "61": "79af3541e544.mp3",
+   "62": "f715cccf8423.mp3",
+   "63": "22beb3f7e0c2.mp3",
+   "64": "64b15b5656c0.mp3",
+   "65": "0945817a4ad2.mp3",
+   "66": "da927b5aeac0.mp3",
+   "67": "a57852aa6227.mp3",
+   "68": "31a9edf4d04f.mp3",
+   "69": "de815128324a.mp3",
+   "70": "5d737ea7cf95.mp3",
+   "71": "15cb6b90dee2.mp3",
+   "72": "a6ee49ef1a51.mp3",
+   "73": "e59f98301740.mp3",
+   "74": "f36ee1745e22.mp3",
+   "75": "fdcd3acddf38.mp3",
+   "76": "2ddb0430503c.mp3",
+   "77": "2800b689ca1d.mp3",
+   "78": "f020dc3f41ee.mp3",
+   "79": "362a950fd51f.mp3",
+   "80": "7f1860dc3592.mp3",
+   "81": "65a652d7da79.mp3",
+   "82": "ab4583cbc5cd.mp3",
+   "83": "668f77cf9103.mp3",
+   "84": "f98bcfec3f2a.mp3",
+   "85": "4937048bdc6d.mp3",
+   "86": "37ff74020f43.mp3",
+   "87": "a8e3f026a29a.mp3",
+   "88": "db4b769ef4c6.mp3",
+   "89": "ada816c27804.mp3",
+   "90": "d3c75520fdb1.mp3",
+   "91": "652039fde23e.mp3",
+   "92": "f3a72d326393.mp3",
+   "93": "996c5b7989fa.mp3",
+   "94": "f09a28e5ef43.mp3",
+   "95": "15031fb8ed5b.mp3",
+   "96": "1b5e15dd4a07.mp3",
+   "97": "1c7027c73ffa.mp3",
+   "98": "0171d1a5199e.mp3",
+   "99": "55e5836680c6.mp3",
+   "100": "94ec716837b8.mp3",
+   "point": "fa88e02430c0.mp3"
+  }
+ }
+}
